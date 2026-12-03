@@ -1993,3 +1993,44 @@ bunq
 group.one
 i-doit GmbH
 wppmedia
+
+# Found by discover.js on 2026-12-03
+AccuRx | accurx | ashby
+Blip Global | blip-global | greenhouse
+Holywater | holywater | ashby
+P1travel | p1travel | recruitee
+Readdle | readdle70 | greenhouse
+The Exploration Company | the-exploration-company | ashby
+Whalar Group | whalarinc | greenhouse
+
+# Hiring designers in Europe on investors' job boards, 2026-12-03; board guessed on each run
+Novus
+Zapp
+
+# Hiring designers open to Europe on remote job sites, 2026-12-03; board guessed on each run
+6PM GmbH
+7NXT GmbH
+Angelgym GmbH
+Clover Health
+Concentrix
+Crisp
+Cynlr
+Cypress Labs
+Dropbox
+Holidu
+LemFi
+MetaMask
+Outframe
+Pavago
+Payward
+Peec AI
+Phorest Salon Software
+Pinterest
+Prelude
+Re Cap
+Reddit
+Refractal
+Rise Data Labs
+Skdse
+TechBiz Global GmbH
+eleQtron GmbH
