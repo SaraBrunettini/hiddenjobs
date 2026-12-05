@@ -2034,3 +2034,20 @@ Rise Data Labs
 Skdse
 TechBiz Global GmbH
 eleQtron GmbH
+
+# Found by discover.js on 2026-12-05
+60secondstonapoli | 60secondstonapoli | recruitee
+Agriplace1 | agriplace1 | recruitee
+Allyourbi | allyourbi | recruitee
+Avery Dennison | averydennison | smartrecruiters
+Brainlab | brainlab | smartrecruiters
+Delta Electronics | deltaelectronics | smartrecruiters
+Dourolabs Xyz | dourolabs.xyz | ashby
+Greatsky | greatsky | ashby
+Iliad - Free | iliad-free | smartrecruiters
+NielsenIQ | nielseniq | smartrecruiters
+PortmanDentex | portmandentex | smartrecruiters
+Redpine | redpine | ashby
+TransferGo | transfergo | greenhouse
+Vacature Via | vacature-via | homerun
+ZoomInfo Technologies LLC | zoominfo | greenhouse
