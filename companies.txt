@@ -2051,3 +2051,8 @@ Redpine | redpine | ashby
 TransferGo | transfergo | greenhouse
 Vacature Via | vacature-via | homerun
 ZoomInfo Technologies LLC | zoominfo | greenhouse
+
+# Found by discover.js on 2026-12-06
+Corelab | corelab.wd12/CLB | workday
+NCLH | nclh.wd108/NCL_Shoreside_Careers | workday
+Rehlko | rehlko.wd12/Reh | workday
