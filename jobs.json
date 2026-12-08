@@ -1,8 +1,462 @@
 {
- "updated": "2026-12-07T19:17:01.171Z",
- "companies": 1388,
- "count": 1169,
+ "updated": "2026-12-08T18:14:49.818Z",
+ "companies": 1389,
+ "count": 1151,
  "jobs": [
+  {
+   "title": "Motion Graphics Designer | Mid-Senior | B2B Suite",
+   "company": "Nord Security",
+   "location": "Vilnius",
+   "country": "Lithuania",
+   "city": "Vilnius",
+   "discipline": "Motion",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "€2.6K – €4.2K a month",
+   "url": "https://jobs.ashbyhq.com/nord-security/846873ca-c7ee-438b-aa78-7d18c0382859",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Staff Product Designer",
+   "company": "Pennylane",
+   "location": "All France (remote)",
+   "country": "France",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/pennylane/bc3725b2-d8f3-45ed-adcc-b64049fc27a0",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Visual Merchandiser - Milano Corso Vittorio Emanuele",
+   "company": "Adidas",
+   "location": "Milan, Italy",
+   "country": "Italy",
+   "city": "Milan",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.adidas-group.com/job/Milan-Visual-Merchandiser-Milano-Corso-Vittorio-Emanuele/1455727733/",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Cabin Designer – New Development Floor to Floor (all gender)",
+   "company": "Alten",
+   "location": "Hamburg, HH, Germany",
+   "country": "Germany",
+   "city": "Hamburg",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/ALTEN/744000165919379",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Manager, Vendor Onboarding Design",
+   "company": "Delivery Hero",
+   "location": "Budapest, Hungary",
+   "country": "Hungary",
+   "city": "Budapest",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/DeliveryHero/744000165959229",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Video Editor & Community Manager",
+   "company": "Bertelsmann-Jobs",
+   "location": "Stockholm, Sweden",
+   "country": "Sweden",
+   "city": "Stockholm",
+   "discipline": "Motion",
+   "type": "Part-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165986577",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Associate Creative Director",
+   "company": "Blackline",
+   "location": "London, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://blackline.wd108.myworkdayjobs.com/BlackLineCareers/job/Senior-Graphic-Designer_001790",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Design & Proposal Engineer Safety & Security | Bosch Building Technologies",
+   "company": "Bosch Group",
+   "location": "Nieuwegein, UT, Netherlands",
+   "country": "Netherlands",
+   "city": "Nieuwegein",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165942849",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Infirmier Diplômé d'Etat - Réanimation Chirurgicale Congénitale - Jour/Nuit (H/F)",
+   "company": "Groupe Hospitalier Paris Saint Joseph",
+   "location": "Le Plessis-Robinson, IDF, France",
+   "country": "France",
+   "city": "Le Plessis-Robinson",
+   "discipline": "Motion",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/GroupeHospitalierParisSaintJoseph/744000165949150",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Visual Merchandiser (m/w/d) - Region Zurich (100% - 38.5 Wochenstuden)",
+   "company": "H&M Group",
+   "location": "Zürich, ZH, Switzerland",
+   "country": "Switzerland",
+   "city": "Zurich",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/HMGroup/744000166005482",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Visual Merchandiser",
+   "company": "H&M Group",
+   "location": "Hillerød, Denmark; Frederiksberg, Denmark",
+   "country": "Denmark",
+   "city": "Hillerød",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/HMGroup/744000165999571",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Sr. Copywriter - Kraken Pro",
+   "company": "Kraken Com",
+   "location": "Europe",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "$83.4K – $166.8K",
+   "url": "https://jobs.ashbyhq.com/kraken.com/6064492d-3fe8-449a-8013-fb196853409c",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Graphic Fabrication and Implementation Manager",
+   "company": "NBCUniversal",
+   "location": "Bedford, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Bedford",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165987459",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Assistant Design Manager",
+   "company": "NBCUniversal",
+   "location": "Bedford, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Bedford",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165986649",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Product Designer Mobile Senior H/F",
+   "company": "NEXTON",
+   "location": "Paris, IDF, France",
+   "country": "France",
+   "city": "Paris",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/NEXTON/744000166020559",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Senior Product Designer",
+   "company": "Peec",
+   "location": "Berlin",
+   "country": "Germany",
+   "city": "Berlin",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": "€100K – €120K",
+   "url": "https://jobs.ashbyhq.com/peec/a3f239ac-f3eb-4661-b047-e80c0227b6bf",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Fiction Cover Designer - HCCB",
+   "company": "HarperCollins",
+   "location": "London, Greater London",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": "£33.5K – £36K",
+   "url": "https://harpercollins.pinpointhq.com/en/postings/a982354e-d811-438a-97a6-29a2d39198a0",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Middle Creative Marketing Manager | Brainer",
+   "company": "Boosta",
+   "location": "Remote, Global; Remote, Ukraine",
+   "country": "Ukraine",
+   "city": null,
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://job-boards.eu.greenhouse.io/boosta/jobs/5072195101",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Senior Creative Marketing Manager | Brainer",
+   "company": "Boosta",
+   "location": "Remote, Global; Remote, Ukraine",
+   "country": "Ukraine",
+   "city": null,
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://job-boards.eu.greenhouse.io/boosta/jobs/5072167101",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Working Student - Brand Designer",
+   "company": "Teampicnic",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "country": "Netherlands",
+   "city": "Amsterdam",
+   "discipline": "Brand",
+   "type": "Internship",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.picnic.app/nl/vacancies?gh_jid=8463501",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Service Designer",
+   "company": "Telia",
+   "location": "Solna, Sweden",
+   "country": "Sweden",
+   "city": "Solna",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://teliacompany.wd3.myworkdayjobs.com/Telia_careers/job/Solna/Service-Designer_63900-2",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Senior Product Designer",
+   "company": "Sky",
+   "location": "Osterley, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Osterley",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Senior-Product-Designer_R0061019-1",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Stagiair User Experience designer",
+   "company": "NN",
+   "location": "Rotterdam, Netherlands",
+   "country": "Netherlands",
+   "city": "Rotterdam",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://nngroup.wd3.myworkdayjobs.com/WDExternal/job/Rotterdam/Stagiair-User-Experience-designer_REQ2709523-1",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "User Experience Research Intern",
+   "company": "Signify",
+   "location": "Eindhoven, Netherlands",
+   "country": "Netherlands",
+   "city": "Eindhoven",
+   "discipline": "Research",
+   "type": "Internship",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Eindhoven/User-Experience-Research-Intern_367193",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Senior Designer UI/UX",
+   "company": "Deutsche Bank",
+   "location": "Frankfurt Taunusanlage 12, Germany; Bucharest, 6a Dimitrie Pompeiu Blvd, Romania",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Frankfurt-Taunusanlage-12/Senior-Designer-UI-UX---d-m-w-_R0452900",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Product Design Lead",
+   "company": "Barclays",
+   "location": "Canary Wharf, 1 Churchill Place, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Canary Wharf",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/Product-Design-Lead_JR-0000122278",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "UI/UX Designer",
+   "company": "Everstar",
+   "location": "Multiple locations, Ukraine",
+   "country": "Ukraine",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://everstar.breezy.hr/p/cee8b260f45d-ui-ux-designer",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "SportXP - Daily Movement Senior Digital Product Designer",
+   "company": "Decathlon Digital",
+   "location": "France · Multiple locations, France",
+   "country": "France",
+   "city": "France Multiple locations",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5011171101",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "UX Designer",
+   "company": "Zeal Network",
+   "location": "London, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/zeal-network/5bc8f306-3809-4e25-bfed-ee4dfba1d877",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Product Designer (Senior/Staff)",
+   "company": "Personio",
+   "location": "Berlin, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Berlin",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://personio.jobs.personio.com/job/2919756",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Senior Product Designer (Remote, European Union)",
+   "company": "Spacelift",
+   "location": "Remote, Warsaw, Poland",
+   "country": "Poland",
+   "city": "Warsaw",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://careers.spacelift.io/jobs/8841691-senior-product-designer-remote-european-union",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Staff Technical Product Designer, AI",
+   "company": "Personio",
+   "location": "Berlin, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Berlin",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://personio.jobs.personio.com/job/2919762",
+   "posted": "2026-12-08",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Graphic Designer - Packaging",
+   "company": "Fanatics Collectibles",
+   "location": "London, England, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Brand",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4540799009",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Brand Filmmaker",
+   "company": "Vesoma",
+   "location": "Munich",
+   "country": "Germany",
+   "city": "Munich",
+   "discipline": "Brand",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/vesoma/f9e3d74b-70ad-4b08-9f7d-c7ecd47aac43",
+   "posted": "2026-12-08"
+  },
   {
    "title": "Social Creative",
    "company": "DEPT",
@@ -45,7 +499,7 @@
   {
    "title": "Product Designer",
    "company": "Lendable",
-   "location": "London",
+   "location": "London; London, United Kingdom",
    "country": "United Kingdom",
    "city": "London",
    "discipline": "Product & UX",
@@ -82,19 +536,6 @@
    "posted": "2026-12-07"
   },
   {
-   "title": "Product Designer",
-   "company": "Malt",
-   "location": "Berlin",
-   "country": "Germany",
-   "city": "Berlin",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.lever.co/malt/ce1879b1-dbf4-4675-9f21-e5d63d09c979",
-   "posted": "2026-12-07"
-  },
-  {
    "title": "Stage Design '27",
    "company": "iO Digital",
    "location": "Utrecht, Netherlands",
@@ -108,19 +549,6 @@
    "posted": "2026-12-07"
   },
   {
-   "title": "Systems Design Engineer",
-   "company": "Alten",
-   "location": "Stevenage, England, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Stevenage",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/ALTEN/744000165712235",
-   "posted": "2026-12-07"
-  },
-  {
    "title": "Alternance - Chargé(e) de veille technologique & animation de communautés – CTO Office (H/F)",
    "company": "Devoteam",
    "location": "Levallois-Perret, IDF, France",
@@ -131,19 +559,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000165798411",
-   "posted": "2026-12-07"
-  },
-  {
-   "title": "Part Time Visual Merchandising Supervisor, Tommy Hilfiger Kids - Roermond (€17.39)",
-   "company": "PVH (Tommy Hilfiger, Calvin Klein)",
-   "location": "Tommy Hilfiger Kids Roermond Outlet, Netherlands",
-   "country": "Netherlands",
-   "city": null,
-   "discipline": "Other",
-   "type": "Part-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Tommy-Hilfiger-Kids-Roermond-Outlet/Part-Time-Visual-Merchandising-Supervisor--Tommy-Hilfiger-Kids---Roermond---1739-_R61358",
    "posted": "2026-12-07"
   },
   {
@@ -186,29 +601,16 @@
    "posted": "2026-12-07"
   },
   {
-   "title": "AFRY Future Stars -harjoittelija LVI-suunnitteluun, Special Design -tiimiin",
-   "company": "AFRY",
-   "location": "Espoo, Uusimaa, Finland",
-   "country": "Finland",
-   "city": "Espoo",
-   "discipline": "Other",
-   "type": "Part-time",
+   "title": "Senior Graphic Designer",
+   "company": "Aikidosecurity",
+   "location": "Ghent, Belgium",
+   "country": "Belgium",
+   "city": "Ghent",
+   "discipline": "Brand",
+   "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://jobs.smartrecruiters.com/AFRY/744000165683241",
-   "posted": "2026-12-07"
-  },
-  {
-   "title": "AFRY Future Stars -harjoittelija Special Design tiimiin",
-   "company": "AFRY",
-   "location": "Espoo, Uusimaa, Finland",
-   "country": "Finland",
-   "city": "Espoo",
-   "discipline": "Other",
-   "type": "Part-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/AFRY/744000165682815",
+   "url": "https://aikidosecurity.recruitee.com/o/senior-graphic-designer",
    "posted": "2026-12-07"
   },
   {
@@ -261,19 +663,6 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/bjakcareer/ae4a99bc-8d7f-4500-80f0-d5a3cfd051ac",
-   "posted": "2026-12-07"
-  },
-  {
-   "title": "Design Engineer (f/m/div.)",
-   "company": "Bosch Group",
-   "location": "Cacia, Aveiro, Portugal",
-   "country": "Portugal",
-   "city": "Cacia",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165808529",
    "posted": "2026-12-07"
   },
   {
@@ -355,6 +744,71 @@
    "posted": "2026-12-07"
   },
   {
+   "title": "Senior Conversion Copywriter, Growth",
+   "company": "Jerry Ai",
+   "location": "Remote",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "$120K – $165K",
+   "url": "https://jobs.ashbyhq.com/Jerry.ai/3f2f3e06-341a-4acb-8ac9-58699833fac2",
+   "posted": "2026-12-07"
+  },
+  {
+   "title": "Growth Copywriter",
+   "company": "Jerry Ai",
+   "location": "Remote",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "$100K – $145K",
+   "url": "https://jobs.ashbyhq.com/Jerry.ai/e9177a7e-2129-4049-9b7f-9d53cfdceb1a",
+   "posted": "2026-12-07"
+  },
+  {
+   "title": "Senior Growth Copywriter",
+   "company": "Jerry Ai",
+   "location": "Remote",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "$120K – $165K",
+   "url": "https://jobs.ashbyhq.com/Jerry.ai/c105aefc-5b5b-4a0f-aa4f-7979e9da5cc9",
+   "posted": "2026-12-07"
+  },
+  {
+   "title": "Conversion Copywriter, Growth",
+   "company": "Jerry Ai",
+   "location": "Remote",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "$100K – $145K",
+   "url": "https://jobs.ashbyhq.com/Jerry.ai/8663ffe9-0910-4c9c-bda7-ed08f06ef3e4",
+   "posted": "2026-12-07"
+  },
+  {
+   "title": "Creative Director, Growth",
+   "company": "Jerry Ai",
+   "location": "Remote",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "$180K – $210K",
+   "url": "https://jobs.ashbyhq.com/Jerry.ai/325f6bef-5cd9-4786-b27f-0aae12d07b32",
+   "posted": "2026-12-07"
+  },
+  {
    "title": "Product Designer H/F",
    "company": "NEXTON",
    "location": "Lille, Hauts-de-France, France; Lyon, Auvergne-Rhône-Alpes, France; Paris, IDF, France",
@@ -365,6 +819,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/NEXTON/744000165719499",
+   "posted": "2026-12-07"
+  },
+  {
+   "title": "Organic Creative Producer (TikTok Creators)",
+   "company": "Skelar",
+   "location": "Any of our Offices (Kyiv / Lviv / Warsaw)",
+   "country": "Poland",
+   "city": "Any of our Offices Kyiv",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/SKELAR/8c2d75b8-aab1-4272-9c3f-aabe78d23bf5",
    "posted": "2026-12-07"
   },
   {
@@ -381,22 +848,50 @@
    "posted": "2026-12-07"
   },
   {
-   "title": "Product Designer",
-   "company": "Accenture",
+   "title": "Senior Manager, Product Design",
+   "company": "Runna",
    "location": "London, United Kingdom",
    "country": "United Kingdom",
    "city": "London",
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "Hybrid",
+   "salary": "£117.9K–£131.3K",
+   "url": "https://jobs.ashbyhq.com/runna/e56392da-6f47-4def-8a98-66d5d75556a0",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "UX/UI Specialist",
+   "company": "Qualco Group",
+   "location": "Valletta, Malta",
+   "country": "Malta",
+   "city": "Valletta",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
    "salary": null,
-   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/London/Growth-Strategist_R00362391-1",
+   "url": "https://jobs.workable.com/view/hzgTU9PizNrRF7XE3gbd6S/ux%2Fui-specialist-in-valletta-at-qualco-group",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Lead Product Designer",
+   "company": "Hilo by Aktiia",
+   "location": "Remote, Ireland",
+   "country": "Ireland",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.workable.com/view/2B2Qf6hSY7o1Hqx6LDJ1Ng/remote-lead-product-designer-(m%2Ff%2Fd)-in-ireland-at-hilo-by-aktiia",
    "posted": "2026-12-07",
    "via": "UX Jobs"
   },
   {
    "title": "(Senior) UX Researcher",
-   "company": "Eventim De",
+   "company": "CTS Eventim",
    "location": "Hamburg, Germany",
    "country": "Germany",
    "city": "Hamburg",
@@ -437,20 +932,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Capability Lead - Product Design",
-   "company": "Rolls-Royce",
-   "location": "Derby, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Derby",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://rollsroyce.wd3.myworkdayjobs.com/Contingent/job/Derby/Capability-Lead---Product-Design_JR6164059-1",
-   "posted": "2026-12-07",
-   "via": "UX Jobs"
-  },
-  {
    "title": "UX Architect Senior Specialist",
    "company": "Novartis",
    "location": "Barcelona Gran Vía, Spain",
@@ -465,16 +946,30 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Service Design Analyst - Belgrade, Serbia",
-   "company": "NCR Atleos",
-   "location": "Belgrade, Srb, Serbia",
-   "country": "Serbia",
-   "city": "Belgrade",
+   "title": "Content Designer",
+   "company": "ING",
+   "location": "Bruxelles Avenue Marnix (ING), Belgium",
+   "country": "Belgium",
+   "city": "Bruxelles Avenue Marnix",
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/Bruxelles-Avenue-Marnix-ING/Content-Designer_REQ-10124215-1",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Digital Learning & UX Lead",
+   "company": "Air Liquide",
+   "location": "AL Paris HO HR Group, France",
+   "country": "France",
+   "city": "AL Paris HO HR Group",
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/BELGRADE-SRB/Service-Design-Analyst---Belgrade--Serbia_R1155624",
+   "url": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/AL-Paris-HO---HR---Group/Digital-Learning---UX-Lead_R10104011-1",
    "posted": "2026-12-07",
    "via": "UX Jobs"
   },
@@ -489,6 +984,76 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://wiley.wd1.myworkdayjobs.com/wiley_careers/job/Iasi-ROU/Lead-Designer--UI-UX_R2601668",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Head of Product Design",
+   "company": "Surfshark",
+   "location": "Vilnius, Kaunas, Lithuania",
+   "country": "Lithuania",
+   "city": "Vilnius",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/surfshark/08ad9fc0-a7a2-47ed-9694-c769cc15ef01",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Senior Product Designer",
+   "company": "Hilo by Aktiia",
+   "location": "Remote, Ireland",
+   "country": "Ireland",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.workable.com/view/rmBxGc6fso5PvvD4DrMdaM/remote-senior-product-designer-(m%2Ff%2Fd)-in-ireland-at-hilo-by-aktiia",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "UX Designer",
+   "company": "Vonage",
+   "location": "Poland",
+   "country": "Poland",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://job-boards.greenhouse.io/vonage/jobs/8940901002",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "UX Designer, AI App",
+   "company": "Act",
+   "location": "Remote, Spain",
+   "country": "Spain",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/actcareers/340337a9-d986-4d41-b0ed-f6f2de5f2d24",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Senior Designer",
+   "company": "Act",
+   "location": "United Kingdom",
+   "country": "United Kingdom",
+   "city": null,
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/actcareers/271d151c-7a69-4832-a58a-5650258ef364",
    "posted": "2026-12-07",
    "via": "UX Jobs"
   },
@@ -549,20 +1114,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "UI Designer for Healthcare/MedTech products",
-   "company": "Siemens Healthineers",
-   "location": "Bratislava, Bratislava Region, Slovakia",
-   "country": "Slovakia",
-   "city": "Bratislava",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101847/UI-Designer-for-Healthcare-MedTech-products-m-f-d",
-   "posted": "2026-12-07",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Technical UX Designer - 6 Month Freelance/Fixed Term Contract, Electric Square",
    "company": "Keywords Studios",
    "location": "Remote, Remote, United Kingdom",
@@ -591,6 +1142,34 @@
    "via": "UX Jobs"
   },
   {
+   "title": "Summer Internship UX 2027",
+   "company": "Vend",
+   "location": "Oslo, Norway",
+   "country": "Norway",
+   "city": "Oslo",
+   "discipline": "Product & UX",
+   "type": "Internship",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://emp.jobylon.com/jobs/401911-vend-summer-internship-ux-2027/",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "UI Designer for Healthcare/MedTech products",
+   "company": "Siemens Healthineers",
+   "location": "Bratislava, Bratislava Region, Slovakia",
+   "country": "Slovakia",
+   "city": "Bratislava",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101847/UI-Designer-for-Healthcare-MedTech-products-m-f-d",
+   "posted": "2026-12-07",
+   "via": "UX Jobs"
+  },
+  {
    "title": "Junior Brand Designer, UK",
    "company": "Blank Street",
    "location": "London, UK",
@@ -604,6 +1183,19 @@
    "posted": "2026-12-07"
   },
   {
+   "title": "Art Director",
+   "company": "Peak Performance",
+   "location": "Stockholm, Sweden",
+   "country": "Sweden",
+   "city": "Stockholm",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://peakperformance.teamtailor.com/jobs/8847019-art-director",
+   "posted": "2026-12-07"
+  },
+  {
    "title": "Freelance Product Designer",
    "company": "Prelude",
    "location": "Paris, France",
@@ -614,6 +1206,19 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/prelude/66818bd0-e25c-4592-a5c2-ac36530087fd",
+   "posted": "2026-12-07"
+  },
+  {
+   "title": "Consumer Panel UX Researcher",
+   "company": "NielsenIQ",
+   "location": "Lisbon, 11, Portugal",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "discipline": "Research",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165855903",
    "posted": "2026-12-07"
   },
   {
@@ -642,6 +1247,19 @@
    "url": "https://sdg.teamtailor.com/jobs/8813308-senior-product-designer",
    "posted": "2026-12-06",
    "via": "UX Jobs"
+  },
+  {
+   "title": "Senior / Staff Product Designer",
+   "company": "Linear",
+   "location": "Europe",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.ashbyhq.com/linear/ba8a41d2-4198-481a-a7f4-e09c5364ff7f",
+   "posted": "2026-12-05"
   },
   {
    "title": "Visual Merchandising Specialist adidas (H/F/D) - Avignon",
@@ -695,20 +1313,6 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://careers.phorest.com/jobs/8819162-product-design-manager",
-   "posted": "2026-12-05",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "Staff Designer – Remote-First",
-   "company": "EPI Company",
-   "location": "Remote, Brussels, Belgium",
-   "country": "Belgium",
-   "city": "Brussels",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://careers.epicompany.eu/jobs/8393869-staff-designer-remote-first",
    "posted": "2026-12-05",
    "via": "UX Jobs"
   },
@@ -835,16 +1439,16 @@
    "posted": "2026-12-04"
   },
   {
-   "title": "Senior Product Designer (Remote, European Union)",
-   "company": "Spacelift",
-   "location": "Warsaw, Poland",
-   "country": "Poland",
-   "city": "Warsaw",
-   "discipline": "Product & UX",
+   "title": "Strategic Design Lead",
+   "company": "Schibsted",
+   "location": "Oslo, Norway; Stockholm, Sweden",
+   "country": "Sweden",
+   "city": "Oslo",
+   "discipline": "Leadership",
    "type": "Full-time",
-   "workplace": "Remote",
+   "workplace": "Hybrid",
    "salary": null,
-   "url": "https://careers.spacelift.io/jobs/8841691-senior-product-designer-remote-european-union",
+   "url": "https://schibsted.teamtailor.com/jobs/8844192-strategic-design-lead",
    "posted": "2026-12-04"
   },
   {
@@ -858,19 +1462,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/Version1/744000165220445",
-   "posted": "2026-12-04"
-  },
-  {
-   "title": "In-store Visual Merchandiser",
-   "company": "PVH (Tommy Hilfiger, Calvin Klein)",
-   "location": "Tommy Hilfiger Ankara, Türkiye",
-   "country": "Turkey",
-   "city": "Tommy Hilfiger Ankara",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Tommy-Hilfiger-Ankara/In-store-Visual-Merchandiser_R50321",
    "posted": "2026-12-04"
   },
   {
@@ -965,16 +1556,16 @@
    "posted": "2026-12-04"
   },
   {
-   "title": "Creative Producer",
+   "title": "Senior Creative Producer",
    "company": "Ruby Labs",
-   "location": "Ukraine",
-   "country": "Ukraine",
+   "location": "Poland; Ukraine",
+   "country": "Europe-wide",
    "city": null,
    "discipline": "Other",
    "type": "Full-time",
    "workplace": "Remote",
    "salary": null,
-   "url": "https://jobs.ashbyhq.com/ruby-labs/cca54173-7886-4324-bc30-1ef836525a92",
+   "url": "https://jobs.ashbyhq.com/ruby-labs/2580f747-1ce3-491e-b008-decaafb8d2a1",
    "posted": "2026-12-04"
   },
   {
@@ -1028,20 +1619,6 @@
    "salary": "€5.5K – €7.5K",
    "url": "https://careers.vinted.com/jobs/5057175101?gh_jid=5057175101",
    "posted": "2026-12-04"
-  },
-  {
-   "title": "UX Design & Research Operations Manager",
-   "company": "Tesco",
-   "location": "London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/UX-Design-Research-Operations-Manager/219256",
-   "posted": "2026-12-04",
-   "via": "UX Jobs"
   },
   {
    "title": "Staff Product Designer, Graphics & Motion",
@@ -1156,20 +1733,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Senior Designer - Payments and Savings",
-   "company": "Rabobank",
-   "location": "Utrecht Croeselaan 18, Netherlands",
-   "country": "Netherlands",
-   "city": "Utrecht Croeselaan",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://rabobank.wd3.myworkdayjobs.com/jobs/job/Utrecht-Croeselaan-18/Senior-Designer_JR_00148126-1",
-   "posted": "2026-12-04",
-   "via": "UX Jobs"
-  },
-  {
    "title": "UX Design Manager, Growth & Monetization",
    "company": "Gen Digital",
    "location": "CZE - Prague, Czechia",
@@ -1222,6 +1785,20 @@
    "workplace": "On-site",
    "salary": "€40k–€67k",
    "url": "https://relx.wd3.myworkdayjobs.com/ElsevierJobs/job/Amsterdam/UX-Researcher-I_R120821-2",
+   "posted": "2026-12-04",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Senior Product Designer",
+   "company": "airSlate",
+   "location": "Wroclaw, Poland",
+   "country": "Poland",
+   "city": "Wroclaw",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.lever.co/airslate/9a332c9c-ae57-4e7e-8acc-e42adbe6c8ac",
    "posted": "2026-12-04",
    "via": "UX Jobs"
   },
@@ -1348,19 +1925,6 @@
    "posted": "2026-12-04"
   },
   {
-   "title": "Junior Designer - Corporate Design (f/m/d)",
-   "company": "Mutabor",
-   "location": "Hamburg",
-   "country": "Germany",
-   "city": "Hamburg",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://mutabor.jobs.personio.de/job/2921921",
-   "posted": "2026-12-04"
-  },
-  {
    "title": "Trainee Design (f/m/d)",
    "company": "Mutabor",
    "location": "Hamburg",
@@ -1371,19 +1935,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://mutabor.jobs.personio.de/job/2921880",
-   "posted": "2026-12-04"
-  },
-  {
-   "title": "Praktikant Design (m/w/d)",
-   "company": "Tomtailorgroup",
-   "location": "Headquarter Hamburg, Germany",
-   "country": "Germany",
-   "city": "Headquarter Hamburg",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor/job/Headquarter-Hamburg/Praktikant-Design--m-w-d-_JR103036",
    "posted": "2026-12-04"
   },
   {
@@ -1465,19 +2016,6 @@
    "posted": "2026-12-04"
   },
   {
-   "title": "Lead Designer - FTC",
-   "company": "PortmanDentex",
-   "location": "Cheltenham, England, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Cheltenham",
-   "discipline": "Other",
-   "type": "Contract",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/PortmanDentex/744000165227509",
-   "posted": "2026-12-04"
-  },
-  {
    "title": "Junior Social Creative",
    "company": "DEPT",
    "location": "Amsterdam",
@@ -1506,14 +2044,14 @@
   {
    "title": "Conversational Banking : Conversation Designer",
    "company": "N26",
-   "location": "Berlin; Barcelona",
+   "location": "Barcelona; Berlin",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Other",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://n26.com/en-eu/careers/positions/8417496?gh_jid=8417496",
+   "url": "https://n26.com/en-eu/careers/positions/8442200?gh_jid=8442200",
    "posted": "2026-12-03"
   },
   {
@@ -1631,19 +2169,6 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/axle-careers/b6fec250-e86c-42b9-891c-87075a137f4b",
-   "posted": "2026-12-03"
-  },
-  {
-   "title": "Praktikum Digital Design und Animation",
-   "company": "Bertelsmann-Jobs",
-   "location": "Hamburg, Hamburg, Germany",
-   "country": "Germany",
-   "city": "Hamburg",
-   "discipline": "Motion",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165061649",
    "posted": "2026-12-03"
   },
   {
@@ -1804,7 +2329,7 @@
    "city": "Salford Quays",
    "discipline": "Product & UX",
    "type": "Full-time",
-   "workplace": "On-site",
+   "workplace": "Hybrid",
    "salary": null,
    "url": "https://bupa.wd3.myworkdayjobs.com/EXT_CAREER/job/Salford-Quays/Lead-Product-Designer_R1502098-1",
    "posted": "2026-12-03",
@@ -1909,6 +2434,20 @@
    "via": "UX Jobs"
   },
   {
+   "title": "Principal UX Designer",
+   "company": "Xebia",
+   "location": "Poland",
+   "country": "Poland",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://job-boards.greenhouse.io/xebiacee/jobs/6279497004",
+   "posted": "2026-12-03",
+   "via": "UX Jobs"
+  },
+  {
    "title": "Senior Product Designer - AI Team",
    "company": "Tebi",
    "location": "Amsterdam, Netherlands",
@@ -1961,20 +2500,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://join.com/companies/ndi/17009464-ux-ui-designer-w-m-d",
-   "posted": "2026-12-03",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "Senior Product Designer - Product & Experience",
-   "company": "Capco",
-   "location": "UK - London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/capco/jobs/8441316",
    "posted": "2026-12-03",
    "via": "UX Jobs"
   },
@@ -2115,6 +2640,19 @@
    "posted": "2026-12-02"
   },
   {
+   "title": "Creative Copywriter | Mid-Senior | Saily",
+   "company": "Nord Security",
+   "location": "Warsaw; Vilnius",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": "PLN 9.7K – PLN 17K a month",
+   "url": "https://jobs.ashbyhq.com/nord-security/66ad66dc-7069-4640-839b-153ff6dfd9f0",
+   "posted": "2026-12-02"
+  },
+  {
    "title": "Senior Creative - Digital Innovation",
    "company": "Adidas",
    "location": "Amsterdam, Netherlands",
@@ -2229,19 +2767,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/NEXTON/744000164739259",
-   "posted": "2026-12-02"
-  },
-  {
-   "title": "Senior Creative Producer",
-   "company": "Ruby Labs",
-   "location": "Poland",
-   "country": "Poland",
-   "city": null,
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/ruby-labs/2580f747-1ce3-491e-b008-decaafb8d2a1",
    "posted": "2026-12-02"
   },
   {
@@ -2439,20 +2964,6 @@
   },
   {
    "title": "Senior UX Designer",
-   "company": "MindWave",
-   "location": "Leuven, Belgium",
-   "country": "Belgium",
-   "city": "Leuven",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://apply.workable.com/mindwave-1/j/C6B3E62483/",
-   "posted": "2026-12-02",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "Senior UX Designer",
    "company": "G+D Netcetera",
    "location": "Ohrid, North Macedonia",
    "country": "North Macedonia",
@@ -2515,19 +3026,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/vesoma/26aee502-b1df-40cd-835b-1db769114086",
-   "posted": "2026-12-02"
-  },
-  {
-   "title": "Design Principal Engineer - FEA & Solidworks",
-   "company": "Baxter",
-   "location": "Marsa, Malta, Malta",
-   "country": "Malta",
-   "city": "Marsa",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Marsa-Malta/Principal-Engineer--R-D_JR-214025-1",
    "posted": "2026-12-02"
   },
   {
@@ -2619,19 +3117,6 @@
    "workplace": "On-site",
    "salary": "$160K – $190K",
    "url": "https://jobs.ashbyhq.com/greatsky/79f210df-e773-4655-a555-2612d60e4eb8",
-   "posted": "2026-12-02"
-  },
-  {
-   "title": "Web Designer: AI-Native (Mid or Senior)",
-   "company": "ZoomInfo Technologies LLC",
-   "location": "Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": "$80.5K – $126.5K",
-   "url": "https://www.zoominfo.com/careers?gh_jid=8948645002",
    "posted": "2026-12-02"
   },
   {
@@ -2765,19 +3250,6 @@
    "posted": "2026-12-01"
   },
   {
-   "title": "Afstudeerstage UX Research & Design",
-   "company": "KPN",
-   "location": "Amsterdam, NH, Netherlands",
-   "country": "Netherlands",
-   "city": "Amsterdam",
-   "discipline": "Research",
-   "type": "Internship",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/KPN/744000164519676",
-   "posted": "2026-12-01"
-  },
-  {
    "title": "Team Leader Design H/F",
    "company": "NEXTON",
    "location": "Paris, IDF, France",
@@ -2801,19 +3273,6 @@
    "workplace": "On-site",
    "salary": "€3K",
    "url": "https://jobs.ashbyhq.com/peec/f51d161e-7382-4c8b-a632-a4de0f4310b4",
-   "posted": "2026-12-01"
-  },
-  {
-   "title": "Specialist Technician - Design Informatics",
-   "company": "The University of Edinburgh",
-   "location": "Edinburgh, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Edinburgh",
-   "discipline": "Other",
-   "type": "Part-time",
-   "workplace": "On-site",
-   "salary": "£35.3K – £40.7K",
-   "url": "https://www.jobs.ac.uk/job/DTU474/specialist-technician-design-informatics",
    "posted": "2026-12-01"
   },
   {
@@ -3175,6 +3634,19 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.lever.co/omnisend/7e0a3897-c2bd-45f4-a081-ee9284342992",
+   "posted": "2026-11-30"
+  },
+  {
+   "title": "Product Designer",
+   "company": "Vestiaire Collective",
+   "location": "Paris",
+   "country": "France",
+   "city": "Paris",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.lever.co/vestiairecollective/9dcbef37-2232-436a-a150-18a712b309c1",
    "posted": "2026-11-30"
   },
   {
@@ -3574,19 +4046,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.adidas-group.com/job/Cannock-VISUAL-MERCHANDISER-CANNOCK/1380155433/",
-   "posted": "2026-11-28"
-  },
-  {
-   "title": "Junior Graphic Designer Sportstyle RCC Apparel",
-   "company": "Puma",
-   "location": "Herzogenaurach, Germany",
-   "country": "Germany",
-   "city": "Herzogenaurach",
-   "discipline": "Brand",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://about.puma.com/en/jobs/junior-graphic-designer-sportstyle-rcc-apparel-r42519",
    "posted": "2026-11-28"
   },
   {
@@ -4165,20 +4624,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Head of Product & Product Design",
-   "company": "Tails",
-   "location": "Richmond, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Richmond",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://careers.tails.com/jobs/8553058-head-of-product-product-design",
-   "posted": "2026-11-28",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Product Designer",
    "company": "Medius",
    "location": "London, United Kingdom",
@@ -4333,20 +4778,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Freelance - UX/Product Designer",
-   "company": "Ofelia",
-   "location": "Remote, France",
-   "country": "France",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Contract",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.ofelia.com/jobs/8789879-freelance-ux-product-designer",
-   "posted": "2026-11-28",
-   "via": "UX Jobs"
-  },
-  {
    "title": "UX Manager",
    "company": "Rebel Rebel Music",
    "location": "Granada, Spain",
@@ -4464,84 +4895,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000164048579",
-   "posted": "2026-11-27"
-  },
-  {
-   "title": "Senior Design Engineer",
-   "company": "ASSYSTEM",
-   "location": "Derby, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Derby",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/ASSYSTEM/744000164047039",
-   "posted": "2026-11-27"
-  },
-  {
-   "title": "Conversion Copywriter, Growth",
-   "company": "Jerry Ai",
-   "location": "Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Content",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": "$100K – $145K",
-   "url": "https://jobs.ashbyhq.com/Jerry.ai/21399fe1-e57b-4cf4-b5eb-b6764664fe80",
-   "posted": "2026-11-27"
-  },
-  {
-   "title": "Senior Growth Copywriter",
-   "company": "Jerry Ai",
-   "location": "Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Content",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": "$120K – $165K",
-   "url": "https://jobs.ashbyhq.com/Jerry.ai/3629d59e-3584-44d3-b7f5-ec0fad164704",
-   "posted": "2026-11-27"
-  },
-  {
-   "title": "Growth Copywriter",
-   "company": "Jerry Ai",
-   "location": "Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Content",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": "$100K – $145K",
-   "url": "https://jobs.ashbyhq.com/Jerry.ai/b488e8a1-7269-43e2-86be-e6cc43ec59b0",
-   "posted": "2026-11-27"
-  },
-  {
-   "title": "Senior Conversion Copywriter, Growth",
-   "company": "Jerry Ai",
-   "location": "Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Content",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": "$120K – $165K",
-   "url": "https://jobs.ashbyhq.com/Jerry.ai/02dc9692-948e-4b01-a414-a0796c7230e3",
-   "posted": "2026-11-27"
-  },
-  {
-   "title": "Creative Director, Growth",
-   "company": "Jerry Ai",
-   "location": "Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": "$180K – $210K",
-   "url": "https://jobs.ashbyhq.com/Jerry.ai/baeb655a-779e-4612-9c99-06c4cc543383",
    "posted": "2026-11-27"
   },
   {
@@ -4894,32 +5247,6 @@
    "posted": "2026-11-26"
   },
   {
-   "title": "Content Designer - Senior Associate",
-   "company": "Capitalone",
-   "location": "London, Eng, United Kingdom; Nottingham,  Eng",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Content",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/London-Eng/Content-Designer---Senior-Associate_R1006075",
-   "posted": "2026-11-26"
-  },
-  {
-   "title": "Product Design Lead (UX)",
-   "company": "Capitalone",
-   "location": "Nottingham,  Eng, United Kingdom; London, Eng",
-   "country": "United Kingdom",
-   "city": "Nottingham",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Nottingham--Eng/Product-Designer--UX----Manager_R1006072",
-   "posted": "2026-11-26"
-  },
-  {
    "title": "Digital Design Engineer",
    "company": "Monolithicpower",
    "location": "Schaffhausen - Switzerland, Switzerland",
@@ -4969,19 +5296,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://tailorfox.teamtailor.com/jobs/8801236-progettista-meccanico-technical-designer",
-   "posted": "2026-11-26"
-  },
-  {
-   "title": "Design Director",
-   "company": "Supermassive Games",
-   "location": "Guildford, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Guildford",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://apply.workable.com/j/B9B1838656",
    "posted": "2026-11-26"
   },
   {
@@ -5309,6 +5623,19 @@
    "posted": "2026-11-25"
   },
   {
+   "title": "Visual Merchandiser - Maasmechelen",
+   "company": "Adidas",
+   "location": "Brussels, Belgium",
+   "country": "Belgium",
+   "city": "Brussels",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.adidas-group.com/job/Brussels-Visual-Merchandiser-Maasmechelen/1389562133/",
+   "posted": "2026-11-25"
+  },
+  {
    "title": "VISUAL MERCHANDISER (M/W/D) BCS FRANKFURT",
    "company": "Adidas",
    "location": "Frankfurt, Germany",
@@ -5332,19 +5659,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.adidas-group.com/job/Wertheim-Visual-Merchandiser-%28mwd%29-Wertheim-BW/1460520433/",
-   "posted": "2026-11-25"
-  },
-  {
-   "title": "Visual Merchandiser - Maasmechelen",
-   "company": "Adidas",
-   "location": "Brussels, Belgium",
-   "country": "Belgium",
-   "city": "Brussels",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.adidas-group.com/job/Brussels-Visual-Merchandiser-Maasmechelen/1389562133/",
    "posted": "2026-11-25"
   },
   {
@@ -5439,19 +5753,6 @@
    "posted": "2026-11-25"
   },
   {
-   "title": "In-Store Visual Merchandiser - Temps Plein (CDD)",
-   "company": "PVH (Tommy Hilfiger, Calvin Klein)",
-   "location": "Tommy Hilfiger Paris, France",
-   "country": "France",
-   "city": "Tommy Hilfiger Paris",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Tommy-Hilfiger-Paris/In-Store-Visual-Merchandiser---Temps-Plein--CDD-_R64550",
-   "posted": "2026-11-25"
-  },
-  {
    "title": "Product Design Lead, AI Workflows/Decisioning",
    "company": "Assured",
    "location": "Remote",
@@ -5527,19 +5828,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000163650344",
-   "posted": "2026-11-25"
-  },
-  {
-   "title": "Infirmier Diplômé d'Etat - Réanimation Chirurgicale Congénitale - Jour/Nuit (H/F)",
-   "company": "Groupe Hospitalier Paris Saint Joseph",
-   "location": "Le Plessis-Robinson, IDF, France",
-   "country": "France",
-   "city": "Le Plessis-Robinson",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/GroupeHospitalierParisSaintJoseph/744000163631230",
    "posted": "2026-11-25"
   },
   {
@@ -5814,20 +6102,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Freelance Lead Service Designer",
-   "company": "Projects by IF",
-   "location": "London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
-   "type": "Contract",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/projectsbyif/8fa122d2-7012-4d80-99d8-343a5ed88369",
-   "posted": "2026-11-25",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Senior UI Designer – Design System iOS",
    "company": "VO2 Group",
    "location": "Paris, France",
@@ -6016,18 +6290,18 @@
   {
    "title": "UI Designer",
    "company": "DEPT",
-   "location": "Budapest; Zagreb, Split",
+   "location": "Zagreb, Split; Budapest",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8413757",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8264174",
    "posted": "2026-11-24"
   },
   {
-   "title": "UX Designer",
+   "title": "UX Designer (mid-level)",
    "company": "DEPT",
    "location": "Zagreb, Budapest, Split",
    "country": "Hungary",
@@ -6197,20 +6471,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Product Designer (UX/UI) - 12 month FTC",
-   "company": "Lloyds Banking Group",
-   "location": "London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
-   "type": "Contract",
-   "workplace": "On-site",
-   "salary": "£73k–£81k",
-   "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/London/Product-Designer--UX-UI----12-month-FTC_167049-1",
-   "posted": "2026-11-24",
-   "via": "UX Jobs"
-  },
-  {
    "title": "STAGE - Business Analyst & UX/UI Design",
    "company": "STMicroelectronics",
    "location": "Rousset, France",
@@ -6225,30 +6485,16 @@
    "via": "UX Jobs"
   },
   {
-   "title": "AI Artist Intern (UI) - Socialpoint",
-   "company": "Zynga",
-   "location": "Barcelona, Spain",
-   "country": "Spain",
-   "city": "Barcelona",
-   "discipline": "Product & UX",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004",
-   "posted": "2026-11-24",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Lead UX Designer - 12-Month FTC",
    "company": "Lloyds Banking Group",
-   "location": "London, United Kingdom",
+   "location": "Bristol, United Kingdom",
    "country": "United Kingdom",
-   "city": "London",
+   "city": "Bristol",
    "discipline": "Product & UX",
    "type": "Contract",
    "workplace": "On-site",
    "salary": "£93k–£109k",
-   "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/London/Lead-UX-Designer---12-Month-FTC_165468-1",
+   "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers/job/Bristol/Lead-UX-Designer---12-Month-FTC_165468-1",
    "posted": "2026-11-24",
    "via": "UX Jobs"
   },
@@ -6518,14 +6764,14 @@
   {
    "title": "Visual Merchandising Specialist adidas (H/F/D)",
    "company": "Adidas",
-   "location": "Metz, France; Miramas, France and 2 more",
+   "location": "Beaucouze, France; Metz, France and 2 more",
    "country": "France",
-   "city": "Metz",
+   "city": "Beaucouze",
    "discipline": "Other",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://jobs.adidas-group.com/job/Metz-Visual-Merchandising-Specialist-adidas-%28HFD%29/1436618333/",
+   "url": "https://jobs.adidas-group.com/job/Beaucouze-Visual-Merchandising-Specialist-adidas-%28HFD%29/1383174333/",
    "posted": "2026-11-23"
   },
   {
@@ -6622,14 +6868,14 @@
   {
    "title": "Game Designer / AI Game Prototyper",
    "company": "Tripledot Studios",
-   "location": "Barcelona; Warsaw",
+   "location": "Warsaw; Barcelona",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Other",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043843101",
+   "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
    "posted": "2026-11-23"
   },
   {
@@ -6827,32 +7073,6 @@
    "url": "https://apply.workable.com/methods/j/705259AF75/",
    "posted": "2026-11-23",
    "via": "UX Jobs"
-  },
-  {
-   "title": "Technical Animator",
-   "company": "Cloudimperiumgames",
-   "location": "Manchester, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Manchester",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers/job/Manchester/Technical-Animator_JR101568-1",
-   "posted": "2026-11-23"
-  },
-  {
-   "title": "MES MBR Designer (w/m/d) Hybrid",
-   "company": "Takeda",
-   "location": "AUT - Wien - Industriestrasse 67, Austria",
-   "country": "Austria",
-   "city": "AUT",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/AUT---Wien---Industriestrasse-67/MES-MBR-Designer--w-m-d--Hybrid_R0194668",
-   "posted": "2026-11-23"
   },
   {
    "title": "Product Designer",
@@ -7791,19 +8011,6 @@
    "posted": "2026-11-19"
   },
   {
-   "title": "Senior UX Designer (m/f/n)",
-   "company": "InPost",
-   "location": "Warszawa, Województwo mazowieckie, Poland",
-   "country": "Poland",
-   "city": "Warsaw",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/InPost/744000162504649",
-   "posted": "2026-11-19"
-  },
-  {
    "title": "Visual merchandising design - Internship",
    "company": "Max Mara Fashion Group",
    "location": "Reggio Emilia, Emilia-Romagna, Italy",
@@ -8010,19 +8217,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Graphic Design & Digital Campaign Activation Lead GSA - TZ/VZ",
-   "company": "BDX",
-   "location": "DEU Karlsruhe, Germany",
-   "country": "Germany",
-   "city": "DEU Karlsruhe",
-   "discipline": "Brand",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_GERMANY/job/DEU-Karlsruhe/Graphic-Design---Digital-Campaign-Activation-Lead-GSA---TZ-VZ_R-560893-1",
-   "posted": "2026-11-19"
-  },
-  {
    "title": "Senior UX Writer",
    "company": "Blueprint Technologies",
    "location": "Remote",
@@ -8153,32 +8347,6 @@
    "posted": "2026-11-18"
   },
   {
-   "title": "Layout Designer (Intern)",
-   "company": "Analogdevices",
-   "location": "Spain, Valencia, Cortes Valencianas, Spain",
-   "country": "Spain",
-   "city": "Valencia",
-   "discipline": "Other",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Spain-Valencia-Cortes-Valencianas/Analog-Mixed-Signal-Engineering-Intern_R267042",
-   "posted": "2026-11-18"
-  },
-  {
-   "title": "Lead Product Designer",
-   "company": "Cloudera",
-   "location": "Czech Republic-Prague, Czechia",
-   "country": "Czechia",
-   "city": "Czech Republic-Prague",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career/job/Czech-Republic-Prague/Lead-Product-Designer_261489-1",
-   "posted": "2026-11-18"
-  },
-  {
    "title": "Infirmier Diplômé d'Etat - Réanimation Adulte - Nuit (H/F)",
    "company": "Groupe Hospitalier Paris Saint Joseph",
    "location": "Le Plessis-Robinson, IDF, France",
@@ -8254,19 +8422,6 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/trading212/62892313-ee6c-4eeb-a14e-444c0861e104",
-   "posted": "2026-11-18"
-  },
-  {
-   "title": "English to Belarusian Review Lead for UI, Marketing & Product Content",
-   "company": "Weloglobal",
-   "location": "Remote - Europe",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Contract",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.lever.co/weloglobal/9c91ec15-acac-42fc-8ba0-c5f610556d0d",
    "posted": "2026-11-18"
   },
   {
@@ -8999,6 +9154,32 @@
    "posted": "2026-11-17"
   },
   {
+   "title": "Senior Specialist Visual Merchandising Retail (m/w/d) - Region Süd",
+   "company": "Tomtailorgroup",
+   "location": "Headquarter Hamburg, Germany",
+   "country": "Germany",
+   "city": "Headquarter Hamburg",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor/job/Headquarter-Hamburg/Senior-Specialist-Visual-Merchandising-Retail--m-w-d----Region-Sd_JR102980",
+   "posted": "2026-11-17"
+  },
+  {
+   "title": "Senior Specialist Visual Merchandising Retail (m/w/d) - Region Nord",
+   "company": "Tomtailorgroup",
+   "location": "Headquarter Hamburg, Germany",
+   "country": "Germany",
+   "city": "Headquarter Hamburg",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor/job/Headquarter-Hamburg/Senior-Specialist-Visual-Merchandising-Retail--m-w-d----Deutschland_JR102961",
+   "posted": "2026-11-17"
+  },
+  {
    "title": "Sr Designer",
    "company": "NCLH",
    "location": "Southampton, UK, United Kingdom",
@@ -9251,19 +9432,6 @@
    "posted": "2026-11-13"
   },
   {
-   "title": "Principal Scientist Visual Inspection Steward",
-   "company": "Lilly",
-   "location": "Germany, Alzey, Germany",
-   "country": "Germany",
-   "city": "Alzey",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://lilly.wd115.myworkdayjobs.com/LLY/job/Germany-Alzey/Principal-Scientist-Visual-Inspection_R-98425-1",
-   "posted": "2026-11-13"
-  },
-  {
    "title": "Game Creative Artist, Marketing",
    "company": "Bigger Games",
    "location": "Istanbul",
@@ -9432,14 +9600,14 @@
   {
    "title": "Product Designer",
    "company": "GWI",
-   "location": "London, UK; Athens, GR",
+   "location": "Athens, GR; London, UK",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8936053002",
+   "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8940854002",
    "posted": "2026-11-13"
   },
   {
@@ -9808,19 +9976,6 @@
    "posted": "2026-11-11"
   },
   {
-   "title": "Creative Manager",
-   "company": "Moonpig",
-   "location": "London",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Other",
-   "type": "Contract",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.lever.co/moonpig/7f551fba-b37c-478b-8a81-bfc55a2c8802",
-   "posted": "2026-11-11"
-  },
-  {
    "title": "Freelance Designer",
    "company": "TEAM LEWIS",
    "location": "London, United Kingdom",
@@ -9914,14 +10069,14 @@
   {
    "title": "Senior Design Engineer, Design System",
    "company": "Vinteden",
-   "location": "Vilnius, Lithuania; Kaunas, Lithuania",
+   "location": "Kaunas, Lithuania; Vilnius, Lithuania",
    "country": "Lithuania",
-   "city": "Vilnius",
+   "city": "Kaunas",
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "€5.5K – €7.5K",
-   "url": "https://careers.vinted.com/jobs/5032062101?gh_jid=5032062101",
+   "url": "https://careers.vinted.com/jobs/5033470101?gh_jid=5033470101",
    "posted": "2026-11-11"
   },
   {
@@ -10487,19 +10642,6 @@
    "posted": "2026-11-09"
   },
   {
-   "title": "Visual Merchandiser - Milano Corso Vittorio Emanuele",
-   "company": "Adidas",
-   "location": "Milan, Italy",
-   "country": "Italy",
-   "city": "Milan",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.adidas-group.com/job/Milan-Visual-Merchandiser-Milano-Corso-Vittorio-Emanuele/1455727733/",
-   "posted": "2026-11-09"
-  },
-  {
    "title": "Web Designer",
    "company": "Aikidosecurity",
    "location": "Ghent, Belgium",
@@ -10536,19 +10678,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://boards.greenhouse.io/aloyoga/jobs/6252570004?gh_jid=6252570004",
-   "posted": "2026-11-09"
-  },
-  {
-   "title": "Intern – Instructional Design and Video Production",
-   "company": "Thermofisher",
-   "location": "Brno, Czechia, Czechia",
-   "country": "Czechia",
-   "city": "Brno",
-   "discipline": "Other",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Process-Engineering-Intern_R-01374027",
    "posted": "2026-11-09"
   },
   {
@@ -10617,32 +10746,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/ApplusIDIADA1/744000160564009",
-   "posted": "2026-11-09"
-  },
-  {
-   "title": "Summer Intern - Interior Design",
-   "company": "SOM",
-   "location": "London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Other",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://som.wd5.myworkdayjobs.com/External/job/London/Summer-Intern---Interior-Design_R-4217",
-   "posted": "2026-11-09"
-  },
-  {
-   "title": "Summer Intern - City Design",
-   "company": "SOM",
-   "location": "London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Other",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://som.wd5.myworkdayjobs.com/External/job/London/Summer-Intern---City-Design_R-4216",
    "posted": "2026-11-09"
   },
   {
@@ -10762,19 +10865,6 @@
    "workplace": "On-site",
    "salary": "€65K – €100K",
    "url": "https://jobs.ashbyhq.com/fonio/d95edc12-ff26-45d6-b4a7-c4a5bf8f8f45",
-   "posted": "2026-11-06"
-  },
-  {
-   "title": "Lead UX Researcher",
-   "company": "Condenast",
-   "location": "The Adelphi, London, GB, United Kingdom",
-   "country": "United Kingdom",
-   "city": "The Adelphi",
-   "discipline": "Research",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/The-Adelphi-London-GB/Lead-UX-Designer_R-25306",
    "posted": "2026-11-06"
   },
   {
@@ -11152,19 +11242,6 @@
    "posted": "2026-11-05"
   },
   {
-   "title": "Senior Designer - MW (12 month FTC)",
-   "company": "Asos",
-   "location": "London, England, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Other",
-   "type": "Contract",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/ASOS/744000159904459",
-   "posted": "2026-11-05"
-  },
-  {
    "title": "UI/UX Designer",
    "company": "Huel",
    "location": "Birmingham, United Kingdom",
@@ -11253,6 +11330,19 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/oviva/7cc4d76d-3c43-47dd-a888-835e48a6cb01",
+   "posted": "2026-11-05"
+  },
+  {
+   "title": "Game Designer (Mid/Senior)",
+   "company": "Xsolla",
+   "location": "Serbia",
+   "country": "Serbia",
+   "city": null,
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://jobs.lever.co/xsolla/8e985aa9-d28d-4e22-81f8-c8eebc6de43b",
    "posted": "2026-11-05"
   },
   {
@@ -11352,20 +11442,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Product Designer, UX & Customer Journey",
-   "company": "Valis",
-   "location": "Remote, Remote, United Kingdom",
-   "country": "United Kingdom",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://apply.workable.com/valis/j/7D5F4BFFC5/",
-   "posted": "2026-11-05",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Product / UX Designer",
    "company": "Genetec",
    "location": "Vienna, Austria",
@@ -11406,16 +11482,16 @@
    "posted": "2026-11-05"
   },
   {
-   "title": "Product Designer",
-   "company": "Marshmallow",
-   "location": "London",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
+   "title": "Assistant Designer Footwear Color & Materials - BU Lifestyle (m/f/d)",
+   "company": "Adidas",
+   "location": "Herzogenaurach, Germany",
+   "country": "Germany",
+   "city": "Herzogenaurach",
+   "discipline": "Other",
    "type": "Full-time",
-   "workplace": "Remote",
+   "workplace": "On-site",
    "salary": null,
-   "url": "https://jobs.ashbyhq.com/marshmallow/0aef1ce7-b6f1-409e-8656-5fd177eded62",
+   "url": "https://jobs.adidas-group.com/job/Herzogenaurach-Assistant-Designer-Footwear-Color-&-Materials-BU-Lifestyle-%28mfd%29-BY/1454187333/",
    "posted": "2026-11-04"
   },
   {
@@ -11458,19 +11534,6 @@
    "posted": "2026-11-04"
   },
   {
-   "title": "Stagiair Creative Content en Copywriting",
-   "company": "Melkweg",
-   "location": "Amsterdam",
-   "country": "Netherlands",
-   "city": "Amsterdam",
-   "discipline": "Other",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://melkweg.homerun.co/stagiair-creative-content-en-copywriting-2",
-   "posted": "2026-11-04"
-  },
-  {
    "title": "Lead Copywriter | Email & Retention | Remote",
    "company": "Oktoberagency",
    "location": "Amsterdam",
@@ -11508,6 +11571,20 @@
    "salary": null,
    "url": "https://betterme.breezy.hr/p/9318bf9f9323-trainee-motion-designer",
    "posted": "2026-11-04"
+  },
+  {
+   "title": "Lead UX Researcher",
+   "company": "Condé Nast",
+   "location": "The Adelphi, United Kingdom",
+   "country": "United Kingdom",
+   "city": "The Adelphi",
+   "discipline": "Research",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://condenast.wd115.myworkdayjobs.com/CondeCareers/job/The-Adelphi-London-GB/Lead-UX-Designer_R-25306",
+   "posted": "2026-11-04",
+   "via": "UX Jobs"
   },
   {
    "title": "Senior User Researcher with Dutch",
@@ -11604,20 +11681,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://abriogmbh.recruitee.com/o/werkstudent-uxui-design-mwd-3",
-   "posted": "2026-11-04",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "Senior UI/UX Designer",
-   "company": "Parser",
-   "location": "Remote, Serbia",
-   "country": "Serbia",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Contract",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://parser.bamboohr.com/careers/531",
    "posted": "2026-11-04",
    "via": "UX Jobs"
   },
@@ -12088,19 +12151,6 @@
    "posted": "2026-11-03"
   },
   {
-   "title": "Lead (Senior) Product Designer | Production",
-   "company": "Relex",
-   "location": "Helsinki, Finland; Lisbon, Portugal; Stockholm, Sweden",
-   "country": "Portugal",
-   "city": "Helsinki",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://www.relexsolutions.com/careers/jobs/?gh_jid=8105403003",
-   "posted": "2026-11-02"
-  },
-  {
    "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
    "company": "Camunda",
    "location": "Remote",
@@ -12150,19 +12200,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000159199039",
-   "posted": "2026-11-02"
-  },
-  {
-   "title": "Senior Product Designer, International Expansion",
-   "company": "CLIO",
-   "location": "Dublin, Ireland; London; Barcelona; Manchester",
-   "country": "United Kingdom",
-   "city": "Dublin",
-   "discipline": "Product & UX",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Dublin/Senior-Product-Designer--International-Expansion_REQ-4764",
    "posted": "2026-11-02"
   },
   {
@@ -12228,6 +12265,20 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://parser.bamboohr.com/careers/530",
+   "posted": "2026-11-02",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Senior Product Designer, International Expansion",
+   "company": "Clio",
+   "location": "Dublin, Ireland",
+   "country": "Ireland",
+   "city": "Dublin",
+   "discipline": "Product & UX",
+   "type": "Internship",
+   "workplace": "On-site",
+   "salary": "€84k–€114k",
+   "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Dublin/Senior-Product-Designer--International-Expansion_REQ-4764",
    "posted": "2026-11-02",
    "via": "UX Jobs"
   },
@@ -12461,20 +12512,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://betclic-group.breezy.hr/p/59043505517601-senior-product-designer-sports-f-m",
-   "posted": "2026-10-30",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "UX Designer",
-   "company": "Zeal Network",
-   "location": "Norwich, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Norwich",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/zeal-network/806e6867-1fae-45db-9117-40db7fd4e19f",
    "posted": "2026-10-30",
    "via": "UX Jobs"
   },
@@ -12881,19 +12918,6 @@
    "posted": "2026-10-28"
   },
   {
-   "title": "Instore Visual Merchandiser Tommy Hilfiger Hamburg Alte Post (m/w/d)",
-   "company": "PVH (Tommy Hilfiger, Calvin Klein)",
-   "location": "Tommy Hilfiger Hamburg (Alte Post), Germany",
-   "country": "Germany",
-   "city": "Tommy Hilfiger Hamburg",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Tommy-Hilfiger-Hamburg-Alte-Post/Instore-Visual-Merchandiser-Tommy-Hilfiger-Hamburg-Alte-Post--m-w-d-_R63745",
-   "posted": "2026-10-28"
-  },
-  {
    "title": "Senior Product Designer",
    "company": "Beam Up",
    "location": "London",
@@ -13226,19 +13250,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Spring 2027 Undergraduate Graphic Design Intern, Communications Department",
-   "company": "ACLU - Internships",
-   "location": "Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Brand",
-   "type": "Internship",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/acluinternships/jobs/8919464002",
-   "posted": "2026-10-27"
-  },
-  {
    "title": "Project Manager Nieuwbouw bij Ship Motion Group",
    "company": "Delistaff",
    "location": "Dordrecht, Netherlands",
@@ -13249,19 +13260,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://delistaff.recruitee.com/o/project-manager-nieuwbouw-bij-ship-motion-group",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "Store Design Project Manager (H/F)",
-   "company": "Fastretailing",
-   "location": "Paris, France, France",
-   "country": "France",
-   "city": "Paris",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://fastretailing.wd3.myworkdayjobs.com/headquarters_eu_Uniqlo/job/Paris-France/Store-Design-Project-Manager--H-F-_R00000004176309",
    "posted": "2026-10-27"
   },
   {
@@ -13513,19 +13511,6 @@
    "posted": "2026-10-23"
   },
   {
-   "title": "Engineer, Design Evaluation Engineering",
-   "company": "Analogdevices",
-   "location": "Italy, Milan, Assago, Italy",
-   "country": "Italy",
-   "city": "Milan",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Italy-Milan-Assago/Engineer--Design-Evaluation-Engineering_R266004",
-   "posted": "2026-10-23"
-  },
-  {
    "title": "Ausbildung Kauffrau:Kaufmann im Einzelhandel mit dem Schwerpunkt Visual Merchandising",
    "company": "E. Breuninger GmbH & Co.",
    "location": "Leipzig, SN, Germany; München, BY, Germany",
@@ -13641,6 +13626,20 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/Miratech1/744000157494671",
+   "posted": "2026-10-23",
+   "via": "UX Jobs"
+  },
+  {
+   "title": "Lead Product Designer",
+   "company": "Cloudera",
+   "location": "Czech Republic-Prague, Czechia",
+   "country": "Czechia",
+   "city": "Czech Republic-Prague",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career/job/Czech-Republic-Prague/Lead-Product-Designer_261489-1",
    "posted": "2026-10-23",
    "via": "UX Jobs"
   },
@@ -13953,20 +13952,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Senior Designer - UI/UX",
-   "company": "Deutsche Bank",
-   "location": "Bucharest, 6a Dimitrie Pompeiu Blvd, Romania",
-   "country": "Romania",
-   "city": "Bucharest",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bucharest-6A-Dimitrie-Pompeiu-Blvd/Senior-Designer---UI-UX--f-m-x-_R0453573",
-   "posted": "2026-10-22",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Senior Product Designer - Store layout",
    "company": "Decathlon Digital",
    "location": "Villeneuve-d'Ascq, France",
@@ -14155,6 +14140,19 @@
    "posted": "2026-10-21"
   },
   {
+   "title": "Staff Product Designer - Platform Design",
+   "company": "Spotify",
+   "location": "London",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://jobs.lever.co/spotify/f02fb195-ba10-40bd-a926-0318a34a7fae",
+   "posted": "2026-10-21"
+  },
+  {
    "title": "Copywriter: Od dobrého nápadu ke skvělé kampani.",
    "company": "VML",
    "location": "Prague, Czechia",
@@ -14178,19 +14176,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://teamlewis.teamtailor.com/jobs/8584864-stage-curriculare-creative-designer",
-   "posted": "2026-10-21"
-  },
-  {
-   "title": "English to Bosnian Review Lead for UI, Marketing & Product Content",
-   "company": "Weloglobal",
-   "location": "Croatia",
-   "country": "Croatia",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Contract",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.lever.co/weloglobal/421589cc-06c4-49c9-81be-76ca0fc232a2",
    "posted": "2026-10-21"
   },
   {
@@ -14409,19 +14394,6 @@
    "posted": "2026-10-20"
   },
   {
-   "title": "Video Editor & Motion Designer",
-   "company": "Gameloft",
-   "location": "Bucharest, Bucharest, Romania",
-   "country": "Romania",
-   "city": "Bucharest",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/Gameloft/744000156541495",
-   "posted": "2026-10-20"
-  },
-  {
    "title": "Middle Creative Marketing Designer",
    "company": "Skelar",
    "location": "Ukraine, Remote",
@@ -14448,20 +14420,6 @@
    "posted": "2026-10-20"
   },
   {
-   "title": "Staff Interaction Designer",
-   "company": "Cisco",
-   "location": "Krakow, Poland",
-   "country": "Poland",
-   "city": "Krakow",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Krakow-Poland/Staff-Interaction-Designer_2028701",
-   "posted": "2026-10-20",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Senior Product Designer (Brightflag)",
    "company": "Wolters Kluwer",
    "location": "IRL - Dublin, Ireland",
@@ -14472,20 +14430,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://wk.wd3.myworkdayjobs.com/External/job/IRL---Dublin/Senior-Product-Designer--Brightflag-_R0060659",
-   "posted": "2026-10-20",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "Service Design Analyst",
-   "company": "NCR Atleos",
-   "location": "Belgrade, Srb, Serbia",
-   "country": "Serbia",
-   "city": "Belgrade",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/BELGRADE-SRB/Service-Design-Analyst_R1155030",
    "posted": "2026-10-20",
    "via": "UX Jobs"
   },
@@ -14758,6 +14702,20 @@
    "via": "UX Jobs"
   },
   {
+   "title": "UI Artist",
+   "company": "Warner Bros. Discovery",
+   "location": "London Rocksteady Studios Limited, United Kingdom",
+   "country": "United Kingdom",
+   "city": null,
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/London-Rocksteady-Studios-Limited/UI-Artist_R000107616",
+   "posted": "2026-10-17",
+   "via": "UX Jobs"
+  },
+  {
    "title": "Brand & Campaign Designer (m/w/d)",
    "company": "Media Pioneer Publishing Ag",
    "location": "Berlin",
@@ -14807,32 +14765,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://career.sharkmob.com/jobs/8558591-senior-ui-technical-artist",
-   "posted": "2026-10-16"
-  },
-  {
-   "title": "UI Artist",
-   "company": "Warner Bros. Discovery",
-   "location": "London Rocksteady Studios Limited, United Kingdom",
-   "country": "United Kingdom",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/London-Rocksteady-Studios-Limited/UI-Artist_R000107616",
-   "posted": "2026-10-16"
-  },
-  {
-   "title": "Video Artist",
-   "company": "Gameloft",
-   "location": "Bucharest, Bucharest, Romania",
-   "country": "Romania",
-   "city": "Bucharest",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/Gameloft/744000155935130",
    "posted": "2026-10-16"
   },
   {
@@ -14982,20 +14914,6 @@
    "via": "UX Jobs"
   },
   {
-   "title": "UI/UX Designer",
-   "company": "Everstar",
-   "location": "Multiple locations, Ukraine",
-   "country": "Ukraine",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://everstar.breezy.hr/p/bd5634ddc7bb-ui-ux-designer",
-   "posted": "2026-10-15",
-   "via": "UX Jobs"
-  },
-  {
    "title": "Senior UX & Digital Experience Manager",
    "company": "TRUMPF",
    "location": "Ditzingen, Germany",
@@ -15108,14 +15026,14 @@
   {
    "title": "Senior Design Manager (Mensch) New Business",
    "company": "wppmedia",
-   "location": "Hamburg, Germany; Dusseldorf, Germany",
+   "location": "Dusseldorf, Germany; Hamburg, Germany",
    "country": "Germany",
-   "city": "Hamburg",
+   "city": "Dusseldorf",
    "discipline": "Leadership",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5453774008",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5452576008",
    "posted": "2026-10-15"
   },
   {
@@ -15248,19 +15166,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/Klick1/744000155323709",
-   "posted": "2026-10-13"
-  },
-  {
-   "title": "Senior Art Director (Creative Team)",
-   "company": "Klick",
-   "location": "London, England, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/Klick1/744000155322295",
    "posted": "2026-10-13"
   },
   {
@@ -15523,138 +15428,6 @@
    "url": "https://powerfulmedical.jobs.personio.com/job/2823935",
    "posted": "2026-10-11",
    "via": "UX Jobs"
-  },
-  {
-   "title": "AI Motion Designer & Creative Technologist",
-   "company": "DEPT",
-   "location": "Budapest",
-   "country": "Hungary",
-   "city": "Budapest",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8267357",
-   "posted": "2026-10-09"
-  },
-  {
-   "title": "Midweight Designer (CPG / Packaging)",
-   "company": "Landor",
-   "location": "London",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Brand",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/landor/jobs/8261220",
-   "posted": "2026-10-09"
-  },
-  {
-   "title": "Content Designer II",
-   "company": "Affirm",
-   "location": "Remote UK",
-   "country": "United Kingdom",
-   "city": null,
-   "discipline": "Content",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008481003",
-   "posted": "2026-10-09"
-  },
-  {
-   "title": "Design Lead",
-   "company": "Billups",
-   "location": "Serbia",
-   "country": "Serbia",
-   "city": null,
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/billups/4a6af5c1-94c8-470e-b9ca-1393c817fe99",
-   "posted": "2026-10-09"
-  },
-  {
-   "title": "Videographer",
-   "company": "TEAM LEWIS",
-   "location": "London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://teamlewis.teamtailor.com/jobs/8521919-videographer",
-   "posted": "2026-10-09"
-  },
-  {
-   "title": "Brand Designer",
-   "company": "Teton",
-   "location": "Copenhagen",
-   "country": "Denmark",
-   "city": "Copenhagen",
-   "discipline": "Brand",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/teton/dbd1ab88-e0f2-4e0e-8c64-cf5b4fd98bfd",
-   "posted": "2026-10-09"
-  },
-  {
-   "title": "Principal Product Designer - Hospitality",
-   "company": "opentable",
-   "location": "London, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/opentable/jobs/8881012002",
-   "posted": "2026-10-09"
-  },
-  {
-   "title": "Senior Product Designer",
-   "company": "Skalar",
-   "location": "Munich, Germany",
-   "country": "Germany",
-   "city": "Munich",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/skalar/3c9992ed-38e1-42f3-8a5d-0a0b5ce700cc",
-   "posted": "2026-10-09",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "Senior User Researcher",
-   "company": "Methods",
-   "location": "Sheffield, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Sheffield",
-   "discipline": "Research",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://apply.workable.com/methods/j/2EF26623DA/",
-   "posted": "2026-10-09",
-   "via": "UX Jobs"
-  },
-  {
-   "title": "Design & Research - HW & Electronics",
-   "company": "Cynlr",
-   "location": "Switzerland",
-   "country": "Switzerland",
-   "city": null,
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/cynlr/c287092c-31f9-4d20-a3fe-bd93f6088a83",
-   "posted": "2026-10-09"
   }
  ]
 }
