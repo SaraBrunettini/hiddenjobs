@@ -2056,3 +2056,7 @@ ZoomInfo Technologies LLC | zoominfo | greenhouse
 Corelab | corelab.wd12/CLB | workday
 NCLH | nclh.wd108/NCL_Shoreside_Careers | workday
 Rehlko | rehlko.wd12/Reh | workday
+
+# Found by discover.js on 2026-12-09
+Capco | capco | greenhouse
+Ketryx | ketryx | greenhouse
