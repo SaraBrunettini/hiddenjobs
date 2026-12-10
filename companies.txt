@@ -2060,3 +2060,58 @@ Rehlko | rehlko.wd12/Reh | workday
 # Found by discover.js on 2026-12-09
 Capco | capco | greenhouse
 Ketryx | ketryx | greenhouse
+
+# Found by discover.js on 2026-12-10
+Chalmers Studentkår Promotion | chalmersstudentkrpromotion | smartrecruiters
+Decircletalentpartner | decircletalentpartner | recruitee
+Eurofiber | eurofiber1 | smartrecruiters
+Frasers Group | frasersgroup | smartrecruiters
+Gematik | gematik | personio
+Helpware | helpware-inc | breezy
+Huuuge | huuuge | recruitee
+Indrive | indrive | pinpoint
+JOST Umeå | quicke | teamtailor
+Kiron | kiron | personio
+Mastra | mastra | ashby
+Mondaymerch | mondaymerch | recruitee
+Myjewellery | myjewellery | recruitee
+Nacardesign | nacardesign | recruitee
+Paper Snake | paper-snake | homerun
+Plancraft | plancraft | ashby
+Reach plc | reachplc | smartrecruiters
+Royalswinkels | royalswinkels | recruitee
+Safetywing | safetywing | pinpoint
+Sampura | sampura | ashby
+Samy1 | samy1 | recruitee
+Spaak | spaak | ashby
+Summum | summum | personio
+SW Group | swgroup | smartrecruiters
+Syngenta Group | syngentagroup | smartrecruiters
+Tebi | tebi | ashby
+Travelite | travelite | personio
+Turner & Townsend | turnertownsend | smartrecruiters
+Vadella | vadella | pinpoint
+Visma Software Nordic | vismasoftware | teamtailor
+Werken bij De Correspondent | decorrespondent | homerun
+
+# Hiring designers open to Europe on remote job sites, 2026-12-10; board guessed on each run
+Brevo
+Cuspai
+Decathlontechnology
+Distalmotion
+FLOTTE
+Handpicked
+Heymondo
+ICONIC21
+Inception-1
+Intermedia
+Legal Counsel - 12 month FTC at Rightmove Greenhouse
+Light Art Studios GmbH
+Mercury
+OKX
+Rare Emotion UG
+Rematiq Gmbh
+Samsara
+Tailscale
+Upstart
+Wizz
