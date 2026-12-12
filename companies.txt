@@ -1646,7 +1646,7 @@ Algo1
 Avail Project
 BeReal
 Electrify Video Partners
-Homa Games
+Homa Games | homa-games | workable
 Hubvisory
 MLabs
 Optics11
@@ -1973,7 +1973,7 @@ German Design Council - Rat für Formgebung
 Goodmaven
 Gusto, Inc.
 JACQUEMUS
-Keywords Intl1
+Keywords Intl1 | keywords-intl1 | workable
 LastPass
 Ledgy
 Lemrock
@@ -2119,3 +2119,30 @@ Wizz
 # Found by discover.js on 2026-12-11
 A17 | a17 | workable
 Booksy 1 | booksy-1 | workable
+
+# Found by discover.js on 2026-12-12
+Fuku | fuku | workable
+Fulkers Bailey Russell | fulkers-bailey-russell | workable
+Futureplc | futureplc | workable
+Fzeen Retreats | fzeen-retreats | workable
+Garmin Cluj | garmin-cluj | workable
+Genetec Inc | genetec-inc | workable
+Getresponse | getresponse | workable
+Gotymex | gotymex | workable
+Grahamand Brown | grahamand-brown | workable
+Greenvolt | greenvolt | workable
+Gregorys Food Service Group | gregorys-food-service-group | workable
+Guess Europe Sagl | guess-europe-sagl | workable
+Hero Software | hero-software | workable
+Hilobyaktiia | hilobyaktiia | workable
+Hospitable | hospitable | workable
+Human Intelligence | human-intelligence | workable
+Huzzle | huzzle | workable
+Immediate Media Co | immediate-media-co | workable
+Infosys Consulting Europe | infosys-consulting-europe | workable
+Itg | itg | workable
+Jaded London 2 | jaded-london-2 | workable
+Jagex Limited | jagex-limited | workable
+Job Bridge Global 1 | job-bridge-global-1 | workable
+Jobrack | jobrack | workable
+John Paul 4 | john-paul-4 | workable
