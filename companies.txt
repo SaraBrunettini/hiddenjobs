@@ -1625,6 +1625,7 @@ wongdoody
 
 # UX Jobs - the one job board listed from, by choice; each role links to its UX Jobs page and says "via UX Jobs"
 UX Jobs | jobs.uxjobs.io | uxjobs
+UX Gigs | uxgigs.co | uxgigs
 
 # Found by discover.js on 2026-11-19
 7learnings | 7learnings | personio
