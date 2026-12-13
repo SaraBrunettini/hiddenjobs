@@ -297,6 +297,14 @@ const ATS = {
     pinnedOnly: true,
     load: () => readUxJobs(),
   },
+  /* UX Gigs (uxgigs.co) - a UK design job board, also at the owner's choice.
+     Read from its sitemap and job pages (robots.txt allows these; /api/,
+     /admin/, /auth/ and /@modal/ are never touched). Each role links to the
+     company's own posting, taken from the page's Apply button. */
+  uxgigs: {
+    pinnedOnly: true,
+    load: () => readUxGigs(),
+  },
 };
 
 /* Recruiters and staffing agencies list other companies' roles; the board
@@ -336,6 +344,30 @@ async function readUxJobs() {
       via: 'UX Jobs',
     };
   }).filter(r => r.title && r.company);
+}
+
+async function readUxGigs() {
+  const map = await getPage('https://uxgigs.co/sitemap.xml');
+  if (!map) return null;
+  const links = [...new Set([...map.html.matchAll(/<loc>(https:\/\/uxgigs\.co\/job\/[^<]+)<\/loc>/g)].map(m => m[1]))];
+  const rows = await pool(links, 4, async link => {
+    const page = await getPage(link);
+    if (!page) return null;
+    const p = jobPostings(page.html)[0];
+    if (!p || !p.title) return null;
+    const company = text((p.hiringOrganization || {}).name);
+    if (!company || AGENCY.test(company)) return null;
+    /* The Apply button's target: the company's own posting, minus UX Gigs' tracking. */
+    const apply = [...page.html.matchAll(/href="(https?:\/\/[^"]+)"[^>]*>(?:(?!<\/a>)[\s\S])*?Apply now/gi)]
+      .map(m => unXml(m[1])).find(u => !/uxgigs\.co|ux\.page/.test(u));
+    if (!apply) return null;
+    const url = apply.replace(/[?&]utm_[^&]*/g, '').replace(/^([^?]*)&/, '$1?');
+    const b = boardOn(url);
+    if (b && DIRECT_BOARDS.has(`${b.ats}:${b.slug.toLowerCase()}`)) return null;
+    if (p.validThrough && new Date(p.validThrough) < new Date()) return null;
+    return { ...postingRow(p, url), url, company };
+  });
+  return rows.filter(Boolean);
 }
 
 const JAC = 'https://www.jobs.ac.uk';
