@@ -1,8 +1,22 @@
 {
- "updated": "2026-12-13T20:10:25.546Z",
+ "updated": "2026-12-13T21:25:12.571Z",
  "companies": 1431,
- "count": 1288,
+ "count": 1291,
  "jobs": [
+  {
+   "title": "Product Designer",
+   "company": "FourByte",
+   "location": "Remote, Cologne, Germany",
+   "country": "Germany",
+   "city": "Cologne",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://join.com/companies/profitpath/17013049-product-designer-m-w-d",
+   "posted": "2026-12-13",
+   "via": "UX Jobs"
+  },
   {
    "title": "UI/UX Designer",
    "company": "Migrando",
@@ -2187,6 +2201,19 @@
    "posted": "2026-12-11"
   },
   {
+   "title": "Group Creative Director, Marketing",
+   "company": "Wwecorp",
+   "location": "London, UK, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://wwecorp.wd5.myworkdayjobs.com/IMG/job/London-UK/Group-Creative-Director--Marketing_R0008992",
+   "posted": "2026-12-11"
+  },
+  {
    "title": "Social Editor & Motion Graphics",
    "company": "Whalar Group",
    "location": "London, UK",
@@ -2870,19 +2897,6 @@
    "posted": "2026-12-09"
   },
   {
-   "title": "Design Principal",
-   "company": "BUPA",
-   "location": "Salford Quays, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Salford Quays",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://bupa.wd3.myworkdayjobs.com/EXT_CAREER/job/Salford-Quays/Design-Principal_R1502599-1",
-   "posted": "2026-12-09"
-  },
-  {
    "title": "3D Motion Graphic Artist",
    "company": "Evolution",
    "location": "St. Julian's, Malta",
@@ -2963,7 +2977,7 @@
   {
    "title": "Visual Merchandiser",
    "company": "H&M Group",
-   "location": "Hillerød, Denmark",
+   "location": "Hillerød, Denmark; Frederiksberg, Denmark",
    "country": "Denmark",
    "city": "Hillerød",
    "discipline": "Other",
@@ -3578,6 +3592,19 @@
    "workplace": "On-site",
    "salary": "€100K – €120K",
    "url": "https://jobs.ashbyhq.com/peec/a3f239ac-f3eb-4661-b047-e80c0227b6bf",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Email Designer",
+   "company": "Harrods",
+   "location": "Hammersmith, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Hammersmith",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://harrods.wd3.myworkdayjobs.com/Harrods_External1/job/Hammersmith/Email-Designer_VAC-55854-1",
    "posted": "2026-12-08"
   },
   {
@@ -4524,6 +4551,19 @@
    "posted": "2026-12-06"
   },
   {
+   "title": "Design Director - Tommy Jeans Women's non-denim",
+   "company": "PVH (Tommy Hilfiger, Calvin Klein)",
+   "location": "Amsterdam, NL, Netherlands",
+   "country": "Netherlands",
+   "city": "Amsterdam",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Amsterdam-NL/Design-Director-Tommy-Jeans_R62981",
+   "posted": "2026-12-06"
+  },
+  {
    "title": "Senior Product Designer",
    "company": "Social Discovery Group",
    "location": "Remote, Remote, Poland",
@@ -4843,14 +4883,14 @@
   {
    "title": "Senior Product Designer, Messaging",
    "company": "Vinteden",
-   "location": "Kaunas, Lithuania; Vilnius, Lithuania",
+   "location": "Vilnius, Lithuania; Kaunas, Lithuania",
    "country": "Lithuania",
-   "city": "Kaunas",
+   "city": "Vilnius",
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "€5.5K – €7.5K",
-   "url": "https://careers.vinted.com/jobs/5059067101?gh_jid=5059067101",
+   "url": "https://careers.vinted.com/jobs/5057175101?gh_jid=5057175101",
    "posted": "2026-12-04"
   },
   {
@@ -6411,45 +6451,6 @@
    "posted": "2026-12-01"
   },
   {
-   "title": "Energy Engineer (Design of Energy Software/ Energy Engineering)",
-   "company": "EUROPEAN DYNAMICS",
-   "location": "Athens, Greece",
-   "country": "Greece",
-   "city": "Athens",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://apply.workable.com/j/D72F706248",
-   "posted": "2026-12-01"
-  },
-  {
-   "title": "User Interface (UI) Designer / Developer",
-   "company": "EUROPEAN DYNAMICS",
-   "location": "Athens, Greece",
-   "country": "Greece",
-   "city": "Athens",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://apply.workable.com/j/A5E0B36D7C",
-   "posted": "2026-12-01"
-  },
-  {
-   "title": "UX/AX Specialist fluent in German",
-   "company": "EUROPEAN DYNAMICS",
-   "location": "Athens, Greece",
-   "country": "Greece",
-   "city": "Athens",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://apply.workable.com/j/7FBC287988",
-   "posted": "2026-12-01"
-  },
-  {
    "title": "UX/UI Designer - Junior/Mid (K/M)",
    "company": "Neontri",
    "location": "Warsaw, Poland",
@@ -6613,6 +6614,19 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/voize/ed04bc70-8902-497a-857b-f9824a71ddbf",
+   "posted": "2026-12-01"
+  },
+  {
+   "title": "Marketing Videographer",
+   "company": "Cloudimperiumgames",
+   "location": "Manchester, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Manchester",
+   "discipline": "Motion",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers/job/Manchester/Marketing-Videographer_JR101639-1",
    "posted": "2026-12-01"
   },
   {
@@ -8122,19 +8136,6 @@
    "posted": "2026-11-26"
   },
   {
-   "title": "Design Director",
-   "company": "Supermassive Games",
-   "location": "Guildford, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Guildford",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://apply.workable.com/j/B9B1838656",
-   "posted": "2026-11-26"
-  },
-  {
    "title": "Senior User Researcher",
    "company": "Transform",
    "location": "London, United Kingdom",
@@ -9318,19 +9319,6 @@
    "posted": "2026-11-24"
   },
   {
-   "title": "UX Designer Internship",
-   "company": "Dentsu Creative Amsterdam",
-   "location": "Amsterdam",
-   "country": "Netherlands",
-   "city": "Amsterdam",
-   "discipline": "Product & UX",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://dentsucreative.homerun.co/ux-design-internship",
-   "posted": "2026-11-24"
-  },
-  {
    "title": "Responsable Visual Merchandising KIABI Andalucía y Levante - Retail Moda",
    "company": "Kiabi",
    "location": "Tomares, AN, Spain",
@@ -9341,6 +9329,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/KIABI/744000163523170",
+   "posted": "2026-11-24"
+  },
+  {
+   "title": "Senior Creative Manager, Classics & Screen Sync - UK & Europe (11 month FTC)",
+   "company": "Umusic",
+   "location": "Kings Cross, London, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Kings Cross",
+   "discipline": "Other",
+   "type": "Contract",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://umusic.wd5.myworkdayjobs.com/UMGUK/job/Kings-Cross-London/Senior-Creative-Manager--Classics---Screen-Sync---UK---Europe--11-month-FTC-_UMG-28087",
    "posted": "2026-11-24"
   },
   {
@@ -9675,14 +9676,14 @@
   {
    "title": "Game Designer / AI Game Prototyper",
    "company": "Tripledot Studios",
-   "location": "Warsaw; Barcelona",
+   "location": "Barcelona; Warsaw",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Other",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
+   "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043843101",
    "posted": "2026-11-23"
   },
   {
@@ -10545,6 +10546,19 @@
    "via": "UX Jobs"
   },
   {
+   "title": "Electronics Engineer - Schematic Designer (m/w/d)",
+   "company": "Baxter",
+   "location": "Saalfeld, Thuringia, Germany",
+   "country": "Germany",
+   "city": "Saalfeld",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Saalfeld-Thuringia/Electronics-Engineer---Schematic-Designer--m-w-d-_JR-211782-1",
+   "posted": "2026-11-20"
+  },
+  {
    "title": "Job d'été : Animateurs/-trices en colonie linguistique - Biarritz - FR",
    "company": "ALPADIA Language Schools SA",
    "location": "Saint-Pée-sur-Nivelle, Nouvelle-Aquitaine, France",
@@ -10931,6 +10945,19 @@
    "url": "https://careers.siemens-healthineers.com/global/en/job/P-100931/Senior-UI-Designer-for-medical-software-products-f-m-d",
    "posted": "2026-11-19",
    "via": "UX Jobs"
+  },
+  {
+   "title": "Graphic Design & Digital Campaign Activation Lead GSA - TZ/VZ",
+   "company": "BDX",
+   "location": "DEU Karlsruhe, Germany",
+   "country": "Germany",
+   "city": "DEU Karlsruhe",
+   "discipline": "Brand",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_GERMANY/job/DEU-Karlsruhe/Graphic-Design---Digital-Campaign-Activation-Lead-GSA---TZ-VZ_R-560893-1",
+   "posted": "2026-11-19"
   },
   {
    "title": "Senior UX Writer",
@@ -11813,19 +11840,6 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://job-boards.greenhouse.io/alu/jobs/8395382",
-   "posted": "2026-11-17"
-  },
-  {
-   "title": "Senior Specialist Visual Merchandising Retail (m/w/d) - Region Süd",
-   "company": "Tomtailorgroup",
-   "location": "Headquarter Hamburg, Germany",
-   "country": "Germany",
-   "city": "Headquarter Hamburg",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor/job/Headquarter-Hamburg/Senior-Specialist-Visual-Merchandising-Retail--m-w-d----Region-Sd_JR102980",
    "posted": "2026-11-17"
   },
   {
@@ -12718,14 +12732,14 @@
   {
    "title": "Senior Design Engineer, Design System",
    "company": "Vinteden",
-   "location": "Kaunas, Lithuania; Vilnius, Lithuania",
+   "location": "Vilnius, Lithuania; Kaunas, Lithuania",
    "country": "Lithuania",
-   "city": "Kaunas",
+   "city": "Vilnius",
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "€5.5K – €7.5K",
-   "url": "https://careers.vinted.com/jobs/5033470101?gh_jid=5033470101",
+   "url": "https://careers.vinted.com/jobs/5032062101?gh_jid=5032062101",
    "posted": "2026-11-11"
   },
   {
@@ -13313,6 +13327,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/ApplusIDIADA1/744000160564009",
+   "posted": "2026-11-09"
+  },
+  {
+   "title": "Senior Copywriter, Marketing",
+   "company": "Wwecorp",
+   "location": "London, UK, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://wwecorp.wd5.myworkdayjobs.com/IMG/job/London-UK/Senior-Copywriter--Marketing_R0008865-2",
    "posted": "2026-11-09"
   },
   {
@@ -15523,14 +15550,14 @@
   {
    "title": "Senior User Researcher, User Research",
    "company": "Vinteden",
-   "location": "Kaunas, Lithuania; Vilnius, Lithuania",
+   "location": "Vilnius, Lithuania; Kaunas, Lithuania",
    "country": "Lithuania",
-   "city": "Kaunas",
+   "city": "Vilnius",
    "discipline": "Research",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "€3.3K – €5.8K",
-   "url": "https://careers.vinted.com/jobs/4996028101?gh_jid=4996028101",
+   "url": "https://careers.vinted.com/jobs/4996026101?gh_jid=4996026101",
    "posted": "2026-10-28"
   },
   {
@@ -15880,14 +15907,14 @@
   {
    "title": "Senior Product Designer",
    "company": "Fluxon",
-   "location": "Romania, Remote; Lithuania, Remote",
+   "location": "Lithuania, Remote; Romania, Remote",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "Remote",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/fluxon/jobs/4747495005",
+   "url": "https://job-boards.greenhouse.io/fluxon/jobs/4747497005",
    "posted": "2026-10-26"
   },
   {
@@ -16465,6 +16492,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://nofence.teamtailor.com/jobs/8590353-ux-designer-in-growth-team",
+   "posted": "2026-10-22"
+  },
+  {
+   "title": "Lehrling Holztechnik - Werkstoffproduktion + Design, Konstruktion & Projektmanagement (m/w/d)",
+   "company": "Storaenso",
+   "location": "Ybbs an der Donau, Austria",
+   "country": "Austria",
+   "city": "Ybbs an der Donau",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://storaenso.wd502.myworkdayjobs.com/Stora_Enso_site_opportunities/job/Ybbs-an-der-Donau/Lehrling-Holztechnik---Werkstoffproduktion---Design--Konstruktion---Projektmanagement--m-w-d-_JR112598",
    "posted": "2026-10-22"
   },
   {
@@ -17271,14 +17311,14 @@
   {
    "title": "Senior Design Manager (Mensch) New Business",
    "company": "wppmedia",
-   "location": "Hamburg, Germany; Dusseldorf, Germany",
+   "location": "Dusseldorf, Germany; Hamburg, Germany",
    "country": "Germany",
-   "city": "Hamburg",
+   "city": "Dusseldorf",
    "discipline": "Leadership",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5453774008",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5452576008",
    "posted": "2026-10-15"
   },
   {
