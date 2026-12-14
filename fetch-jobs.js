@@ -305,6 +305,12 @@ const ATS = {
     pinnedOnly: true,
     load: () => readUxGigs(),
   },
+  /* Remote (remote.com) runs its own hiring site, apply.remote.com. Its public
+     job list is read; the line is "Remote | apply.remote.com | remoteats". */
+  remoteats: {
+    pinnedOnly: true,
+    load: () => readRemoteAts(),
+  },
 };
 
 /* Recruiters and staffing agencies list other companies' roles; the board
@@ -368,6 +374,31 @@ async function readUxGigs() {
     return { ...postingRow(p, url), url, company };
   });
   return rows.filter(Boolean);
+}
+
+async function readRemoteAts() {
+  try {
+    const res = await fetch('https://apply.remote.com/api/public/jobs', {
+      headers: { accept: 'application/json', 'user-agent': 'Mozilla/5.0 (compatible; HiddenJobs)' },
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!res.ok) return null;
+    const { jobs = [] } = await res.json();
+    return jobs.filter(j => j.status === 'open' && j.accepting_applications !== false).map(j => {
+      const remote = /remote/i.test(j.workplace || '');
+      /* "EMEA, NORAM" is open to Europe, so it is listed as Europe-wide. */
+      const area = /emea|europe/i.test(j.location || '') ? 'EMEA' : j.location;
+      return {
+        title: j.title,
+        location: [remote && 'Remote', area].filter(Boolean).join(', ') || 'Not stated',
+        url: `https://apply.remote.com/jobs/${j.public_id}`,
+        posted: j.opened_at,
+        type: j.employment_type,
+        work: remote ? 'remote' : j.workplace,
+        salaryText: (j.pay && j.pay.range_text) || null,
+      };
+    });
+  } catch { return null; }
 }
 
 const JAC = 'https://www.jobs.ac.uk';

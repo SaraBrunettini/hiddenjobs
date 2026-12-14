@@ -115,7 +115,7 @@ Red Badger | redbadger | greenhouse
 Refurbed | refurbed | greenhouse
 Relex | relex | greenhouse
 Remedy | remedy | greenhouse
-Remote | remote | greenhouse
+Remote | apply.remote.com | remoteats
 Sendcloud | sendcloud | greenhouse
 Sensei | sensei | greenhouse
 Showpad | showpad | greenhouse
