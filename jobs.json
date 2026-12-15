@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-14T21:59:40.594Z",
+ "updated": "2026-12-15T01:26:31.004Z",
  "companies": 1431,
- "count": 1266,
+ "count": 1260,
  "jobs": [
+  {
+   "title": "Organizational Design & Effectiveness Manager",
+   "company": "Indrive",
+   "location": "Limassol; London, Greater London",
+   "country": "Europe-wide",
+   "city": null,
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Hybrid",
+   "salary": null,
+   "url": "https://indrive.pinpointhq.com/en/postings/b4ec6736-56b2-4cd4-9d03-16f52e82dedc",
+   "posted": "2026-12-15"
+  },
   {
    "title": "Designer",
    "company": "AKQA",
@@ -762,19 +775,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166975229",
-   "posted": "2026-12-14"
-  },
-  {
-   "title": "Organizational Design & Effectiveness Manager",
-   "company": "Indrive",
-   "location": "Limassol; London, Greater London",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://indrive.pinpointhq.com/en/postings/b4ec6736-56b2-4cd4-9d03-16f52e82dedc",
    "posted": "2026-12-14"
   },
   {
@@ -3010,19 +3010,6 @@
    "posted": "2026-12-10"
   },
   {
-   "title": "Senior Content Designer, AI-First (FTC)",
-   "company": "Sky",
-   "location": "Osterley, United Kingdom; Leeds, Whitehall",
-   "country": "United Kingdom",
-   "city": "Osterley",
-   "discipline": "Content",
-   "type": "Contract",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Senior-Content-Designer--AI-First--FTC-_R0061207-1",
-   "posted": "2026-12-10"
-  },
-  {
    "title": "Digital Growth Designer",
    "company": "Tails.com",
    "location": "Richmond, United Kingdom",
@@ -4426,19 +4413,6 @@
    "posted": "2026-12-07"
   },
   {
-   "title": "Network Design Engineer",
-   "company": "Sky",
-   "location": "London, Brick Lane, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/London-Brick-Lane/Network-Design-Engineer_R0059742-1",
-   "posted": "2026-12-07"
-  },
-  {
    "title": "Junior Graphic Designer & Editor - Social Media (all genders)",
    "company": "ABOUT YOU SE & Co. KG",
    "location": "Hamburg, HH, Germany",
@@ -4965,19 +4939,6 @@
    "posted": "2026-12-06"
   },
   {
-   "title": "Design Director - Tommy Jeans Women's non-denim",
-   "company": "PVH (Tommy Hilfiger, Calvin Klein)",
-   "location": "Amsterdam, NL, Netherlands",
-   "country": "Netherlands",
-   "city": "Amsterdam",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Amsterdam-NL/Design-Director-Tommy-Jeans_R62981",
-   "posted": "2026-12-06"
-  },
-  {
    "title": "Senior Product Designer",
    "company": "Social Discovery Group",
    "location": "Remote, Remote, Poland",
@@ -5322,6 +5283,20 @@
    "via": "UX Jobs"
   },
   {
+   "title": "Senior Content Designer, AI-First (FTC)",
+   "company": "Sky",
+   "location": "Osterley, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Osterley",
+   "discipline": "Content",
+   "type": "Contract",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Senior-Content-Designer--AI-First--FTC-_R0061207-1",
+   "posted": "2026-12-04",
+   "via": "UX Jobs"
+  },
+  {
    "title": "Senior Product Designer",
    "company": "Dashlane",
    "location": "Paris, France",
@@ -5620,19 +5595,6 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://simvia.recruitee.com/o/ai-native-senior-product-designer",
-   "posted": "2026-12-04"
-  },
-  {
-   "title": "Motion Brand Designer",
-   "company": "Dourolabs Xyz",
-   "location": "Europe - Remote",
-   "country": "Europe-wide",
-   "city": null,
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/dourolabs.xyz/72e511c9-c023-4bef-9fb9-c183b217ef7b",
    "posted": "2026-12-04"
   },
   {
@@ -6964,19 +6926,6 @@
    "posted": "2026-12-01"
   },
   {
-   "title": "Marketing Videographer",
-   "company": "Cloudimperiumgames",
-   "location": "Manchester, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Manchester",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers/job/Manchester/Marketing-Videographer_JR101639-1",
-   "posted": "2026-12-01"
-  },
-  {
    "title": "Senior Art Director (d/f/m)",
    "company": "Jungvonmatt",
    "location": "Stuttgart",
@@ -7409,6 +7358,19 @@
    "url": "https://careers.nttdata.com/global/en/job/8069bd1e8e2b700/Lead-User-Researcher",
    "posted": "2026-11-30",
    "via": "UX Jobs"
+  },
+  {
+   "title": "Freie Lehrbeauftragte (m/w/d) im Bereich Interior Design",
+   "company": "Galileo",
+   "location": "Berlin, Germany",
+   "country": "Germany",
+   "city": "Berlin",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://galileo.wd3.myworkdayjobs.com/macromedia_university_career_site/job/Berlin/Freie-Lehrbeauftragte--m-w-d--im-Bereich-Medien---Businessmanagement-und-Management_R-24293",
+   "posted": "2026-11-30"
   },
   {
    "title": "Creative Director",
@@ -8842,19 +8804,6 @@
    "posted": "2026-11-25"
   },
   {
-   "title": "In-Store Visual Merchandiser - Temps Plein (CDD)",
-   "company": "PVH (Tommy Hilfiger, Calvin Klein)",
-   "location": "Tommy Hilfiger Paris, France",
-   "country": "France",
-   "city": "Tommy Hilfiger Paris",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Tommy-Hilfiger-Paris/In-Store-Visual-Merchandiser---Temps-Plein--CDD-_R64550",
-   "posted": "2026-11-25"
-  },
-  {
    "title": "Product Design Lead, AI Workflows/Decisioning",
    "company": "Assured",
    "location": "Remote",
@@ -9782,19 +9731,6 @@
    "posted": "2026-11-23"
   },
   {
-   "title": "Product Designer (UX, UI)",
-   "company": "Sky",
-   "location": "Osterley, United Kingdom; Leeds, Whitehall",
-   "country": "United Kingdom",
-   "city": "Osterley",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Product-Designer--UX--UI-_R0060101",
-   "posted": "2026-11-23"
-  },
-  {
    "title": "UI DESIGNER H/F",
    "company": "NEXTON",
    "location": "Paris, IDF, France",
@@ -9917,6 +9853,20 @@
    "via": "UX Jobs"
   },
   {
+   "title": "Product Designer (UX, UI)",
+   "company": "Sky",
+   "location": "Osterley, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Osterley",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Product-Designer--UX--UI-_R0060101",
+   "posted": "2026-11-23",
+   "via": "UX Jobs"
+  },
+  {
    "title": "UI/UX-Designer in Vollzeit",
    "company": "MCI Solutions",
    "location": "Stuttgart, Germany",
@@ -10029,16 +9979,16 @@
    "via": "UX Jobs"
   },
   {
-   "title": "Technical Animator",
-   "company": "Cloudimperiumgames",
-   "location": "Manchester, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Manchester",
-   "discipline": "Motion",
+   "title": "MES MBR Designer (w/m/d) Hybrid",
+   "company": "Takeda",
+   "location": "AUT - Wien - Industriestrasse 67, Austria",
+   "country": "Austria",
+   "city": "AUT",
+   "discipline": "Other",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers/job/Manchester/Technical-Animator_JR101568-1",
+   "url": "https://takeda.wd502.myworkdayjobs.com/External/job/AUT---Wien---Industriestrasse-67/MES-MBR-Designer--w-m-d--Hybrid_R0194668",
    "posted": "2026-11-23"
   },
   {
@@ -10999,6 +10949,19 @@
    "via": "UX Jobs"
   },
   {
+   "title": "Graphic Design & Digital Campaign Activation Lead GSA - TZ/VZ",
+   "company": "BDX",
+   "location": "DEU Karlsruhe, Germany",
+   "country": "Germany",
+   "city": "DEU Karlsruhe",
+   "discipline": "Brand",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_GERMANY/job/DEU-Karlsruhe/Graphic-Design---Digital-Campaign-Activation-Lead-GSA---TZ-VZ_R-560893-1",
+   "posted": "2026-11-19"
+  },
+  {
    "title": "Principal Product Designer · Process Intelligence",
    "company": "Mendo.ai",
    "location": "Paris, France",
@@ -11105,14 +11068,14 @@
   {
    "title": "Lead Product Designer",
    "company": "Cloudera",
-   "location": "Hungary > Budapest, Hungary; Czech Republic-Prague, Czechia",
-   "country": "Europe-wide",
-   "city": null,
+   "location": "Czech Republic-Prague, Czechia",
+   "country": "Czechia",
+   "city": "Czech Republic-Prague",
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "Hybrid",
    "salary": null,
-   "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career/job/Hungary--Budapest/Lead-Product-Designer_261413-1",
+   "url": "https://cloudera.wd5.myworkdayjobs.com/External_Career/job/Czech-Republic-Prague/Lead-Product-Designer_261489-1",
    "posted": "2026-11-18"
   },
   {
@@ -11869,29 +11832,16 @@
    "posted": "2026-11-17"
   },
   {
-   "title": "Senior Specialist Visual Merchandising Retail (m/w/d) - Region Süd",
-   "company": "Tomtailorgroup",
-   "location": "Headquarter Hamburg, Germany",
-   "country": "Germany",
-   "city": "Headquarter Hamburg",
+   "title": "Graphics Developer",
+   "company": "Formulaone",
+   "location": "Biggin Hill, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Biggin Hill",
    "discipline": "Other",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor/job/Headquarter-Hamburg/Senior-Specialist-Visual-Merchandising-Retail--m-w-d----Region-Sd_JR102980",
-   "posted": "2026-11-17"
-  },
-  {
-   "title": "Senior Specialist Visual Merchandising Retail (m/w/d) - Region Nord",
-   "company": "Tomtailorgroup",
-   "location": "Headquarter Hamburg, Germany",
-   "country": "Germany",
-   "city": "Headquarter Hamburg",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor/job/Headquarter-Hamburg/Senior-Specialist-Visual-Merchandising-Retail--m-w-d----Deutschland_JR102961",
+   "url": "https://formulaone.wd3.myworkdayjobs.com/F1/job/Biggin-Hill/Graphics-Developer_JR101240",
    "posted": "2026-11-17"
   },
   {
@@ -12302,14 +12252,14 @@
   {
    "title": "Product Designer",
    "company": "GWI",
-   "location": "London, UK; Athens, GR",
+   "location": "Athens, GR; London, UK",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8936053002",
+   "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8940854002",
    "posted": "2026-11-13"
   },
   {
@@ -12675,19 +12625,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://job-boards.greenhouse.io/tide/jobs/8201236003",
-   "posted": "2026-11-11"
-  },
-  {
-   "title": "Senior Industrial Designer",
-   "company": "Sky",
-   "location": "Osterley, United Kingdom",
-   "country": "United Kingdom",
-   "city": "Osterley",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Senior-Industrial-Designer_R0060030-1",
    "posted": "2026-11-11"
   },
   {
@@ -14879,19 +14816,6 @@
    "posted": "2026-11-02"
   },
   {
-   "title": "Graphic Designer - Sports International",
-   "company": "Livenation",
-   "location": "London, United Kingdom, United Kingdom",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Brand",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://livenation.wd503.myworkdayjobs.com/RNExternalSite/job/London-United-Kingdom/Graphic-Designer---Sports-International_JR-86488",
-   "posted": "2026-11-02"
-  },
-  {
    "title": "Product Designer",
    "company": "MATCHi",
    "location": "Gothenburg, Sweden",
@@ -15483,14 +15407,14 @@
   {
    "title": "Senior User Researcher, User Research",
    "company": "Vinteden",
-   "location": "Kaunas, Lithuania; Vilnius, Lithuania",
+   "location": "Vilnius, Lithuania; Kaunas, Lithuania",
    "country": "Lithuania",
-   "city": "Kaunas",
+   "city": "Vilnius",
    "discipline": "Research",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "€3.3K – €5.8K",
-   "url": "https://careers.vinted.com/jobs/4996028101?gh_jid=4996028101",
+   "url": "https://careers.vinted.com/jobs/4996026101?gh_jid=4996026101",
    "posted": "2026-10-28"
   },
   {
@@ -15814,14 +15738,14 @@
   {
    "title": "Senior Product Designer",
    "company": "Fluxon",
-   "location": "Lithuania, Remote; Romania, Remote",
+   "location": "Romania, Remote; Lithuania, Remote",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "Remote",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/fluxon/jobs/4747497005",
+   "url": "https://job-boards.greenhouse.io/fluxon/jobs/4747495005",
    "posted": "2026-10-26"
   },
   {
