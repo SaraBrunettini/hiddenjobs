@@ -2137,7 +2137,7 @@
  "Accenture Song": {
   "slug": "accenture.wd103/AccentureCareers",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Adesso": {
   "slug": "adesso",
@@ -2307,7 +2307,7 @@
  "Darktrace": {
   "slug": "darktrace.wd3/darktaceexternal",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Dashmote": {
   "slug": "dashmote",
@@ -2592,7 +2592,7 @@
  "Moneybird": {
   "slug": "moneybird",
   "ats": "homerun",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Monterail": {
   "slug": "monterail",
@@ -2739,6 +2739,11 @@
   "ats": "personio",
   "seen": "2026-12-16"
  },
+ "Rollic": {
+  "slug": "rollic",
+  "ats": "greenhouse",
+  "seen": "2026-12-16"
+ },
  "Salv": {
   "slug": "salv",
   "ats": "personio",
@@ -2872,7 +2877,7 @@
  "Trifork": {
   "slug": "trifork",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Twisto": {
   "slug": "twisto",
@@ -2997,7 +3002,7 @@
  "Warner Bros. Discovery": {
   "slug": "warnerbros.wd5/global",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Nike": {
   "slug": "https://careers.nike.com/",
@@ -3012,7 +3017,7 @@
  "A1group": {
   "slug": "a1group.wd3/A1_Jobs_bg",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "Aampower": {
   "slug": "aampower.wd1/aam-career-site",
@@ -3042,7 +3047,7 @@
  "ACE": {
   "slug": "ace",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "act digital": {
   "slug": "altersolutions",
@@ -3122,7 +3127,7 @@
  "Altera": {
   "slug": "altera.wd1/altera",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "ALX Africa": {
   "slug": "alxafrica",
@@ -3172,7 +3177,7 @@
  "Assist Digital Netherlands": {
   "slug": "assist-digital",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Assured": {
   "slug": "assured",
@@ -3222,7 +3227,7 @@
  "Aviva": {
   "slug": "aviva.wd1/External",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "AWG": {
   "slug": "awg.wd3/AW",
@@ -3247,7 +3252,7 @@
  "Barclays": {
   "slug": "barclays.wd3/External_Career_Site_Barclays",
   "ats": "workday",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Barrière": {
   "slug": "barriere",
@@ -3297,7 +3302,7 @@
  "Blackbaud": {
   "slug": "blackbaud.wd1/ExternalCareers",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Blackline": {
   "slug": "blackline.wd108/BlackLineCareers",
@@ -3307,7 +3312,7 @@
  "Blackrock": {
   "slug": "blackrock.wd1/BlackRock_Professional",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "Blacksemiconductor": {
   "slug": "blacksemiconductor",
@@ -3317,7 +3322,7 @@
  "Boeing": {
   "slug": "boeing.wd1/EXTERNAL_CAREERS",
   "ats": "workday",
-  "seen": "2026-11-30"
+  "seen": "2026-12-16"
  },
  "Bosch Group": {
   "slug": "boschgroup",
@@ -3327,7 +3332,7 @@
  "Bristolmyerssquibb": {
   "slug": "bristolmyerssquibb.wd5/BMS",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "BUPA": {
   "slug": "bupa.wd3/EXT_CAREER",
@@ -3342,7 +3347,7 @@
  "Camping TV": {
   "slug": "camping",
   "ats": "homerun",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "Cancerresearchuk": {
   "slug": "cancerresearchuk.wd3/External_Careers",
@@ -3397,7 +3402,7 @@
  "CITI": {
   "slug": "citi.wd5/2",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "CLIO": {
   "slug": "clio.wd3/ClioCareerSite",
@@ -3502,7 +3507,7 @@
  "Dentsu Creative Amsterdam": {
   "slug": "dentsucreative",
   "ats": "homerun",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "Dentsuaegis": {
   "slug": "dentsuaegis.wd3/DAN_GLOBAL",
@@ -3527,12 +3532,12 @@
  "Ditt Officemakers": {
   "slug": "ditt-officemakers",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Dowjones": {
   "slug": "dowjones.wd1/Dow_Jones_Career",
   "ats": "workday",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "Drees & Sommer SE": {
   "slug": "dreessommerse",
@@ -3542,7 +3547,7 @@
  "Duckwise": {
   "slug": "duckwise",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "E. Breuninger GmbH & Co.": {
   "slug": "ebreuningergmbhco",
@@ -3552,7 +3557,7 @@
  "Ecolab": {
   "slug": "ecolab.wd1/Ecolab_External",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "EDF UK": {
   "slug": "edf-uk",
@@ -3642,7 +3647,7 @@
  "Genesys": {
   "slug": "genesys.wd1/Genesys",
   "ats": "workday",
-  "seen": "2026-12-11"
+  "seen": "2026-12-16"
  },
  "Globalfoundries": {
   "slug": "globalfoundries.wd1/External",
@@ -3702,7 +3707,7 @@
  "Home": {
   "slug": "home",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Hometap": {
   "slug": "hometap",
@@ -3902,7 +3907,7 @@
  "Koos": {
   "slug": "koos",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Koro": {
   "slug": "koro",
@@ -3932,7 +3937,7 @@
  "Kubix Media": {
   "slug": "kubix-media",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Leovegasgroup": {
   "slug": "leovegasgroup",
@@ -3952,7 +3957,7 @@
  "Lilly": {
   "slug": "lilly.wd115/LLY",
   "ats": "workday",
-  "seen": "2026-12-12"
+  "seen": "2026-12-16"
  },
  "Lilt Production": {
   "slug": "lilt-production",
@@ -3982,12 +3987,12 @@
  "Melkweg": {
   "slug": "melkweg",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Mendix": {
   "slug": "mendix",
   "ats": "lever",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "METRO/MAKRO": {
   "slug": "metromakro",
@@ -4167,7 +4172,7 @@
  "Sapph": {
   "slug": "sapph",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Scaleway": {
   "slug": "scaleway",
@@ -4242,7 +4247,7 @@
  "Systek": {
   "slug": "systek",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Tailor&Fox Srl": {
   "slug": "tailorfox",
@@ -4322,7 +4327,7 @@
  "Things I Like Things I Love": {
   "slug": "thingsilikethingsilove",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Thrive Market": {
   "slug": "thrivemarket",
@@ -4372,12 +4377,12 @@
  "Unseen Studio": {
   "slug": "unseenstudio",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "VANMOKUM": {
   "slug": "vanmokum",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "VaynerMedia LLC": {
   "slug": "vaynermedia",
@@ -4497,7 +4502,7 @@
  "ustwo games": {
   "slug": "ustwo-games",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "Rockstar Games": {
   "slug": "rockstargames",
@@ -4507,7 +4512,7 @@
  "Supermassive Games": {
   "slug": "supermassive-games",
   "ats": "workable",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "Mediatonic": {
   "slug": "mediatonic",
@@ -4617,6 +4622,11 @@
  "Map Project Office": {
   "slug": "mapprojectoffice",
   "ats": "greenhouse",
+  "seen": "2026-12-16"
+ },
+ "Bulkhead": {
+  "slug": "bulkhead",
+  "ats": "ashby",
   "seen": "2026-12-16"
  },
  "Marks and Spencer": {
@@ -5242,7 +5252,7 @@
  "Kyutai": {
   "slug": "kyutai",
   "ats": "homerun",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "LEONI": {
   "slug": "leoni1",
@@ -5282,12 +5292,12 @@
  "AG": {
   "slug": "ag.wd3/Airbus",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "AQA": {
   "slug": "aqa.wd3/AQA",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "ASML": {
   "slug": "asml.wd3/asmlext1",
@@ -5327,22 +5337,22 @@
  "DB": {
   "slug": "db.wd3/DBWebsite",
   "ats": "workday",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "Eosgroup": {
   "slug": "eosgroup.wd3/eos",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "Equinor": {
   "slug": "equinor.wd3/EQNR",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "ESET": {
   "slug": "eset.wd3/ESET_External",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "Intel": {
   "slug": "intel.wd1/External",
@@ -5352,7 +5362,7 @@
  "Teamwass": {
   "slug": "teamwass.wd5/WassermanCareers",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "VFC": {
   "slug": "vfc.wd5/vfc_careers",
@@ -5672,7 +5682,7 @@
  "Deckers": {
   "slug": "deckers.wd5/Deckers",
   "ats": "workday",
-  "seen": "2026-12-12"
+  "seen": "2026-12-16"
  },
  "Delistaff": {
   "slug": "delistaff",
@@ -5697,7 +5707,7 @@
  "Djeholdings": {
   "slug": "djeholdings.wd5/edelman-careers-E200",
   "ats": "workday",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "Doccheckgroup": {
   "slug": "doccheckgroup",
@@ -5732,12 +5742,12 @@
  "Evotecgroup": {
   "slug": "evotecgroup.wd3/Evotec_Career_Site",
   "ats": "workday",
-  "seen": "2026-12-11"
+  "seen": "2026-12-16"
  },
  "Fastretailing": {
   "slug": "fastretailing.wd3/headquarters_eu_Uniqlo",
   "ats": "workday",
-  "seen": "2026-12-11"
+  "seen": "2026-12-16"
  },
  "Fieldfisher": {
   "slug": "fieldfisher",
@@ -5747,7 +5757,7 @@
  "FIL": {
   "slug": "fil.wd3/001",
   "ats": "workday",
-  "seen": "2026-12-09"
+  "seen": "2026-12-16"
  },
  "Focusentertainment": {
   "slug": "focusentertainment",
@@ -5757,7 +5767,7 @@
  "Formulaone": {
   "slug": "formulaone.wd3/F1",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Fraser Gmbh": {
   "slug": "fraser-gmbh",
@@ -5767,22 +5777,22 @@
  "Freseniusmedicalcare": {
   "slug": "freseniusmedicalcare.wd3/fme",
   "ats": "workday",
-  "seen": "2026-12-11"
+  "seen": "2026-12-16"
  },
  "Freshfields": {
   "slug": "freshfields.wd3/FBD_101",
   "ats": "workday",
-  "seen": "2026-12-11"
+  "seen": "2026-12-16"
  },
  "Fujifilm": {
   "slug": "fujifilm.wd3/FLB_CS",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Galileo": {
   "slug": "galileo.wd3/macromedia_university_career_site",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Gartner": {
   "slug": "gartner.wd5/EXT",
@@ -5812,12 +5822,12 @@
  "Globalhr": {
   "slug": "globalhr.wd5/REC_RTX_Ext_Gateway",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "GN": {
   "slug": "gn.wd3/GN-Careers",
   "ats": "workday",
-  "seen": "2026-12-10"
+  "seen": "2026-12-16"
  },
  "GRPR": {
   "slug": "grpr.wd3/parques_reunidos",
@@ -5877,7 +5887,7 @@
  "ING": {
   "slug": "ing.wd3/ICSGBLCOR",
   "ats": "workday",
-  "seen": "2026-11-30"
+  "seen": "2026-12-16"
  },
  "Init Ag": {
   "slug": "init-ag",
@@ -6032,7 +6042,7 @@
  "Livenation": {
   "slug": "livenation.wd503/RNExternalSite",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "LNW": {
   "slug": "lnw.wd5/LightWonderExternalCareers",
@@ -6292,7 +6302,7 @@
  "Rollsroyce": {
   "slug": "rollsroyce.wd3/professional",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Rothschildandco": {
   "slug": "rothschildandco.wd3/Rothschildandco_Lateral",
@@ -6312,7 +6322,7 @@
  "Sabre": {
   "slug": "sabre.wd1/SabreJobs",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Sandvik": {
   "slug": "sandvik.wd3/sandvik-jobs",
@@ -6352,7 +6362,7 @@
  "Sedgwick": {
   "slug": "sedgwick.wd1/Sedgwick",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "Semtech": {
   "slug": "semtech.wd1/SemtechCareers",
@@ -6427,7 +6437,7 @@
  "Surbanajurong": {
   "slug": "surbanajurong.wd3/RobertBirdGroup_Careers",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "Swarovski": {
   "slug": "swarovski.wd3/swarovski",
@@ -6472,7 +6482,7 @@
  "Theapexgroup": {
   "slug": "theapexgroup.wd3/apexgroupcareers",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "Tomtailorgroup": {
   "slug": "tomtailorgroup.wd502/TomTailor",
@@ -6487,12 +6497,12 @@
  "Trumpf": {
   "slug": "trumpf.wd3/TRUMPF_Graduates_and_Professionals",
   "ats": "workday",
-  "seen": "2026-12-14"
+  "seen": "2026-12-16"
  },
  "TSYS": {
   "slug": "tsys.wd1/TSYS",
   "ats": "workday",
-  "seen": "2026-12-15"
+  "seen": "2026-12-16"
  },
  "Ttiemea": {
   "slug": "ttiemea.wd3/TTI",
@@ -6537,7 +6547,7 @@
  "Vantagedc": {
   "slug": "vantagedc.wd1/Vantage",
   "ats": "workday",
-  "seen": "2026-12-13"
+  "seen": "2026-12-16"
  },
  "Vattenfall": {
   "slug": "vattenfall",
@@ -6552,7 +6562,7 @@
  "Viatris": {
   "slug": "viatris.wd5/External",
   "ats": "workday",
-  "seen": "2026-12-12"
+  "seen": "2026-12-16"
  },
  "Vira Games": {
   "slug": "viragames",
@@ -6927,7 +6937,7 @@
  "Vacature Via": {
   "slug": "vacature-via",
   "ats": "homerun",
-  "seen": "2026-12-08"
+  "seen": "2026-12-16"
  },
  "ZoomInfo Technologies LLC": {
   "slug": "zoominfo",
@@ -7154,14 +7164,14 @@
   "ats": "ashby",
   "seen": "2026-12-16"
  },
- "Rollic": {
-  "slug": "rollic",
-  "ats": "greenhouse",
+ "Paper Snake": {
+  "slug": "paper-snake",
+  "ats": "homerun",
   "seen": "2026-12-16"
  },
- "Bulkhead": {
-  "slug": "bulkhead",
-  "ats": "ashby",
+ "Werken bij De Correspondent": {
+  "slug": "decorrespondent",
+  "ats": "homerun",
   "seen": "2026-12-16"
  }
 }
