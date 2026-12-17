@@ -2147,3 +2147,36 @@ Jagex Limited | jagex-limited | workable
 Job Bridge Global 1 | job-bridge-global-1 | workable
 Jobrack | jobrack | workable
 John Paul 4 | john-paul-4 | workable
+
+# Found by discover.js on 2026-12-17
+Microsoft AI | microsoftcorporation | greenhouse
+Wiz | wizinc | greenhouse
+
+# Hiring designers in Europe on investors' job boards, 2026-12-17; board guessed on each run
+Airkit
+BLUE ORIGIN
+Instana
+Ora
+
+# Hiring designers open to Europe on remote job sites, 2026-12-17; board guessed on each run
+Adoreal
+Alma
+Almedia
+Artefactjobs
+Artefactlinkedin
+Attendi
+Bsteuern
+Dripify
+Emerald Zebra
+Focus Lab
+Legal
+NDI - Neue Deutsche Infrastruktur GmbH
+Neuralconcept
+OLIVER
+Ogilvy UK
+Quantum
+Sophos
+Sparta Commodities
+Welo Global
+sifflet
+whalarinc
