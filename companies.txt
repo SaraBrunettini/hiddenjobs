@@ -2099,7 +2099,7 @@ Werken bij De Correspondent | decorrespondent | homerun
 Brevo
 Cuspai
 Decathlontechnology
-Distalmotion
+Distalmotion | distalmotion | workable
 FLOTTE
 Handpicked
 Heymondo
@@ -2180,3 +2180,99 @@ Sparta Commodities
 Welo Global
 sifflet
 whalarinc
+
+# Found by discover.js on 2026-12-19
+12build | 12build | recruitee
+829studios | 829studios | ashby
+8am | affinipay1 | greenhouse
+Above Agency | above | teamtailor
+Abriogmbh | abriogmbh | recruitee
+Advenica | advenica | teamtailor
+Aperture London | aperture-london | workable
+Ariesglobal | ariesglobal | ashby
+Ashland | ashland.wd12/ashlandcareers1 | workday
+Automation | automation | recruitee
+Avantarte | avantarte | recruitee
+Avenircollective | avenircollective | recruitee
+B&S International | bsinternational | smartrecruiters
+Ballastnedam | ballastnedam | recruitee
+Birg | birg | workable
+Boltz | boltz | ashby
+Bully Pulpit International 1 | bully-pulpit-international-1 | workable
+Careersdeltacapita | careersdeltacapita | recruitee
+Co–Star | costar | greenhouse
+Cofertility | cofertility | greenhouse
+Commonai | commonai | workable
+Conga | conga | greenhouse
+Convene Hospitality Group | convene | greenhouse
+Cortex | cortex | greenhouse
+Dashlane | dashlane | greenhouse
+Databricks | databricks | greenhouse
+Datavant | datavant2 | greenhouse
+DO & CO | doco1 | smartrecruiters
+effectgroep* | effectgroep | homerun
+Emma Sleep | emma-sleep | lever
+Fastned | fastned | recruitee
+Fingerprint | fingerprint | greenhouse
+Found | found | greenhouse
+Gearset | gearset | ashby
+Goldbergh | goldbergh | workable
+Greenlight Workforce Solutions | greenlight-workforce-solutions | ashby
+Growetalents | growetalents | ashby
+HOW+HOW | howhowltd | teamtailor
+Hyperexponential | hyperexponential | ashby
+HyperGrowth Recruitment | hypergrowthrecruitment | teamtailor
+Intuitive | intuitive | smartrecruiters
+IonQ | ionq | greenhouse
+IT Minds | itminds2 | teamtailor
+iTalent PLUS | italentplus | teamtailor
+Klim | klim | ashby
+Knowunity | knowunity | ashby
+LADbible Group | ladbiblegroup | teamtailor
+LeTueLezioni | letuelezioni | teamtailor
+Loop Earplugs | loop-earplugs | ashby
+LullaBellz | lullabellz | teamtailor
+M+C Saatchi Group | mcsaatchiltd | teamtailor
+Mark43 | mark43 | greenhouse
+Mimica | mimica | ashby
+NavVis | navvis | greenhouse
+Noeri | noeri | ashby
+Nscale | nscaleoperationsukltd | greenhouse
+Onhires | onhires | ashby
+Orbital | orbital | ashby
+Parfumado | parfumado | recruitee
+Patronus | patronus | ashby
+Pencil | pencil | ashby
+Prompt | prompt | ashby
+Runna | runna | ashby
+Ryzesuperfoods | ryzesuperfoods.wd108/Ryze_External_Career_Site | workday
+Scorewarrior | scorewarrior | ashby
+Scribdinc | scribdinc | ashby
+Shield | shield | ashby
+Sperton Global AS | sperton | teamtailor
+Splitmetrics | splitmetrics | ashby
+Strava | strava | ashby
+Talkiatry | talkiatry | ashby
+Tandem Health | tandem-health | ashby
+Technicaengineeringgmbh | technicaengineeringgmbh | recruitee
+Tgs | tgs | recruitee
+The One Studio | theonestudio-1703006998 | teamtailor
+thyssenkrupp Bilstein Sibiu | thyssenkruppromania | teamtailor
+Trainee i Molderegionen (TiM) | moldenaeringsforum | teamtailor
+True Talent Solutions Partners | true-talent-solutions-partners | ashby
+Truelinkfinancial | truelinkfinancial | ashby
+Tusclasesparticulares | tusclasesparticulares | teamtailor
+Twynstragudde | twynstragudde | recruitee
+Tytantechnologiesgmbh | tytantechnologiesgmbh | recruitee
+Uforce | uforce | ashby
+Unstudio | unstudio | recruitee
+Vega | vega | ashby
+Veoneer France Safety Systems | veoneerfr | teamtailor
+waterdrop® | waterdrop-1732181682 | teamtailor
+White Stuff | whitestuff | teamtailor
+Wix | wix2 | smartrecruiters
+WSP Polska | wsppoland | teamtailor
+Yepoda | yepoda | ashby
+Youtrust | yousign | teamtailor
+Zeal Network | zeal-network | ashby
+Zelh | zelh | recruitee
