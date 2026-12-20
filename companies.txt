@@ -2276,3 +2276,6 @@ Yepoda | yepoda | ashby
 Youtrust | yousign | teamtailor
 Zeal Network | zeal-network | ashby
 Zelh | zelh | recruitee
+
+# Found by discover.js on 2026-12-20
+Tapestry | tapestry.wd108/Tapestry_Careers | workday
