@@ -1,8 +1,21 @@
 {
- "updated": "2026-12-25T15:03:30.569Z",
+ "updated": "2026-12-26T14:27:06.428Z",
  "companies": 1574,
- "count": 774,
+ "count": 777,
  "jobs": [
+  {
+   "title": "Visual Merchandiser - Norwich",
+   "company": "H&M Group",
+   "location": "Norwich, England, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Norwich",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.smartrecruiters.com/HMGroup/744000169003039",
+   "posted": "2026-12-26"
+  },
   {
    "title": "Organizational Design & Effectiveness Manager",
    "company": "Indrive",
@@ -14,7 +27,7 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://indrive.pinpointhq.com/en/postings/b4ec6736-56b2-4cd4-9d03-16f52e82dedc",
-   "posted": "2026-12-25"
+   "posted": "2026-12-26"
   },
   {
    "title": "Associate Director – Building Regulations Principal Designer",
@@ -27,7 +40,7 @@
    "workplace": "On-site",
    "salary": "£85K",
    "url": "https://vadella.pinpointhq.com/en/postings/72d1ef8c-2928-4fec-b2d6-4b8c477c0110",
-   "posted": "2026-12-25"
+   "posted": "2026-12-26"
   },
   {
    "title": "Staff Product Designer, Web Foundations",
@@ -56,19 +69,6 @@
    "posted": "2026-12-24"
   },
   {
-   "title": "Senior Design Director, FTW Creative Direction - BU Lifestyle",
-   "company": "Adidas",
-   "location": "Herzogenaurach, Germany",
-   "country": "Germany",
-   "city": "Herzogenaurach",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Design-Director%2C-FTW-Creative-Direction-BU-Lifestyle-BY/1460592333/",
-   "posted": "2026-12-24"
-  },
-  {
    "title": "Visual Merchandiser - Maasmechelen",
    "company": "Adidas",
    "location": "Brussels, Belgium",
@@ -92,6 +92,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.adidas-group.com/job/Wertheim-Visual-Merchandiser-%28mwd%29-Wertheim-BW/1460520433/",
+   "posted": "2026-12-24"
+  },
+  {
+   "title": "Senior Design Director, FTW Creative Direction - BU Lifestyle",
+   "company": "Adidas",
+   "location": "Herzogenaurach, Germany",
+   "country": "Germany",
+   "city": "Herzogenaurach",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.adidas-group.com/job/Herzogenaurach-Senior-Design-Director%2C-FTW-Creative-Direction-BU-Lifestyle-BY/1460592333/",
    "posted": "2026-12-24"
   },
   {
@@ -706,19 +719,6 @@
    "posted": "2026-12-22"
   },
   {
-   "title": "Visual Merchandising Expert adidas (H/F/D)",
-   "company": "Adidas",
-   "location": "Miramas, France",
-   "country": "France",
-   "city": "Miramas",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.adidas-group.com/job/Miramas-Visual-Merchandising-Expert-adidas-%28HFD%29/1420720833/",
-   "posted": "2026-12-22"
-  },
-  {
    "title": "Visual Merchandiser adidas (H/F/D) - Villefontaine",
    "company": "Adidas",
    "location": "France",
@@ -729,6 +729,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.adidas-group.com/job/France-Visual-Merchandiser-adidas-%28HFD%29-Villefontaine/1397042933/",
+   "posted": "2026-12-22"
+  },
+  {
+   "title": "Visual Merchandising Expert adidas (H/F/D)",
+   "company": "Adidas",
+   "location": "Miramas, France",
+   "country": "France",
+   "city": "Miramas",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.adidas-group.com/job/Miramas-Visual-Merchandising-Expert-adidas-%28HFD%29/1420720833/",
    "posted": "2026-12-22"
   },
   {
@@ -940,6 +953,19 @@
    "posted": "2026-12-22"
   },
   {
+   "title": "Electronics Engineer - Schematic Designer (m/w/d)",
+   "company": "Baxter",
+   "location": "Saalfeld, Thuringia, Germany",
+   "country": "Germany",
+   "city": "Saalfeld",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Saalfeld-Thuringia/Electronics-Engineer---Schematic-Designer--m-w-d-_JR-211782-1",
+   "posted": "2026-12-22"
+  },
+  {
    "title": "Creative AI Video Editor (Vilnius)",
    "company": "Orbio World",
    "location": "Vilnius, Lithuania",
@@ -1046,14 +1072,14 @@
   {
    "title": "UI Designer",
    "company": "DEPT",
-   "location": "Zagreb, Split; Budapest",
+   "location": "Budapest; Zagreb, Split",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8506004",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8506005",
    "posted": "2026-12-21"
   },
   {
@@ -1304,6 +1330,19 @@
    "posted": "2026-12-21"
   },
   {
+   "title": "Principal Product Designer - Subscription Growth (Acquisition)",
+   "company": "Dowjones",
+   "location": "Spain - Barcelona, Spain",
+   "country": "Spain",
+   "city": "Barcelona",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Principal-Product-Designer---Subscription-Growth--Acquisition-_Job_Req_54917",
+   "posted": "2026-12-21"
+  },
+  {
    "title": "PLM Administrator, Integrated Spectrum Design (f/m/d)",
    "company": "Isar Aerospace SE",
    "location": "Parsdorf, Bavaria, Germany",
@@ -1501,14 +1540,14 @@
   {
    "title": "Digital Designer",
    "company": "VML",
-   "location": "London, United Kingdom; Faro, Portugal; Lisbon, Portugal; Porto, Portugal",
+   "location": "Faro, Portugal; Lisbon, Portugal; Porto, Portugal; London, United Kingdom",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://www.vml.com/careers/job/8992515002?gh_jid=8992515002",
+   "url": "https://www.vml.com/careers/job/8992490002?gh_jid=8992490002",
    "posted": "2026-12-18"
   },
   {
@@ -1574,19 +1613,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://about.puma.com/en/jobs/internship-color-materials-design-footwear-r43510",
-   "posted": "2026-12-18"
-  },
-  {
-   "title": "Design Adviseur |  Amsterdam (Amstelveen) - Freelance",
-   "company": "Tylko",
-   "location": "Amstelveen, Netherlands",
-   "country": "Netherlands",
-   "city": "Amstelveen",
-   "discipline": "Other",
-   "type": "Contract",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://tylko.recruitee.com/o/design-adviseur-amsterdam-amstelveen-freelance",
    "posted": "2026-12-18"
   },
   {
@@ -2034,14 +2060,14 @@
   {
    "title": "Senior UI Designer",
    "company": "Flo Health",
-   "location": "Poland; Vilnius",
+   "location": "Vilnius; Poland",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/flohealth/jobs/8234557003",
+   "url": "https://job-boards.greenhouse.io/flohealth/jobs/8234556003",
    "posted": "2026-12-17"
   },
   {
@@ -2120,19 +2146,6 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167686504",
-   "posted": "2026-12-17"
-  },
-  {
-   "title": "Technical UI Artist",
-   "company": "Warner Bros. Discovery",
-   "location": "London Rocksteady Studios Limited, United Kingdom",
-   "country": "United Kingdom",
-   "city": null,
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://warnerbros.wd5.myworkdayjobs.com/global/job/London-Rocksteady-Studios-Limited/UI-Artist_R000107616",
    "posted": "2026-12-17"
   },
   {
@@ -2432,6 +2445,32 @@
    "workplace": "Hybrid",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/Devoteam/744000167423799",
+   "posted": "2026-12-16"
+  },
+  {
+   "title": "Junior Industrial Designer",
+   "company": "Sky",
+   "location": "Osterley, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Osterley",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Junior-Industrial-Designer_R0060165",
+   "posted": "2026-12-16"
+  },
+  {
+   "title": "Associate Designer",
+   "company": "ABB",
+   "location": "Brno, Jihomoravský kraj, Czechia, Czechia",
+   "country": "Czechia",
+   "city": "Brno",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Brno-Jihomoravsk-kraj-Czechia/Associate-Designer_JR00056076",
    "posted": "2026-12-16"
   },
   {
@@ -2812,19 +2851,6 @@
    "posted": "2026-12-15"
   },
   {
-   "title": "UX Researcher",
-   "company": "Adidas",
-   "location": "Amsterdam, Netherlands",
-   "country": "Netherlands",
-   "city": "Amsterdam",
-   "discipline": "Research",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.adidas-group.com/job/Amsterdam-UX-Researcher-NH/1466369233/",
-   "posted": "2026-12-15"
-  },
-  {
    "title": "Visual Merchandising Specialist adidas (H/F/D)",
    "company": "Adidas",
    "location": "Beaucouze, France",
@@ -2835,6 +2861,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.adidas-group.com/job/Beaucouze-Visual-Merchandising-Specialist-adidas-%28HFD%29/1383174333/",
+   "posted": "2026-12-15"
+  },
+  {
+   "title": "UX Researcher",
+   "company": "Adidas",
+   "location": "Amsterdam, Netherlands",
+   "country": "Netherlands",
+   "city": "Amsterdam",
+   "discipline": "Research",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.adidas-group.com/job/Amsterdam-UX-Researcher-NH/1466369233/",
    "posted": "2026-12-15"
   },
   {
@@ -2861,6 +2900,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000167239737",
+   "posted": "2026-12-15"
+  },
+  {
+   "title": "Technical Design & Promotion Specialist",
+   "company": "ABB",
+   "location": "USA, NC, Cary, United States of America; Remote, District of Columbia, USA; USA, NJ,  Hackensack, Home Office; Remote, Minnesota, USA; USA, NJ,  Hackettstown, Home Office; Remote, South Dakota, USA; USA, AL,  Birmingham, Home Office; USA, MA,  Burlington, Home Office; USA, TX,  Sugar Land, Home Office; USA, OK,  Bartlesville, Home Office; USA, GA,  Savannah, Home Office; Remote, Arizona, USA; Remote, North Carolina, USA; USA, AR,  Fort Smith, Home Office; USA, GA,  Athens, Home Office; USA, KY,  Louisville, Home Office; USA, NJ,  Cedar Knolls, Home Office; USA, AL,  Courtland, Home Office; USA, WA,  Redmond, Home Office; USA, SC,  Bennettsville, Home Office; Remote, Iowa, USA; Remote , Puerto Rico; USA, WI,  Stevens Point, Home Office; USA, TN,  Portland, Home Office; Remote, Indiana, USA; Remote, New Mexico, USA; Remote, Louisiana, USA; USA, ID,  Lewiston, Home Office; USA, LA,  DeRidder, Home Office; USA, AR,  Pine Bluff, Home Office; USA, ME,  Skowhegan, Home Office; USA, AL,  Prattville, Home Office; Remote, Wisconsin, USA; USA, WI,  Nekoosa, Home Office; Remote, New Jersey, USA; USA, KS,  Liberal, Home Office; Remote, Massachusetts, USA; Remote, Texas, USA; USA, ME,  Yarmouth, Home Office; USA, MI,  Auburn Hills, Home Office; USA, CA,  Carson, Home Office; USA, CT,  Danbury, Home Office; USA, FL,  Ormond Beach, Home Office; USA, MA,  Quincy, Home Office; Remote, American Samoa, USA; USA, SC,  Belton, Home Office; USA, TX,  Deer Park, Home Office; Remote, Wyoming, USA; USA, KY,  Wickliffe, Home Office; USA, CA,  Concord, Home Office; USA, WV,  Lewisburg, Home Office; USA, TN,  Mount Juliet, Home Office; USA, GA,  Albany, Home Office; USA, MO,  Jefferson City, Home Office; Remote, Kentucky, USA; USA, AR,  Ozark, Home Office; USA, CA,  Napa, Home Office; Remote, Ohio, USA; USA, TN,  Chattanooga, Home Office; USA, ME,  Auburn, Home Office; USA, KY,  Hawesville, Home Office; Remote, Nevada, USA; Remote, United States Minor Outlying Islands, USA; USA, TN,  Athens, Home Office; USA, CA,  La Palma, Home Office; USA, WI,  Wisconsin Rapids, Home Office; USA, AR,  McGehee, Home Office; USA, TN,  Nashville, Home Office; USA, WA,  Richland, Home Office; USA, NY,  Staten Island, Home Office; USA, NC,  Marion, Home Office; USA, IN,  Evansville, Home Office; USA, TX,  Schertz, Home Office; USA, TN,  Morristown, Home Office; Remote, Rhode Island, USA; USA, NJ,  North Brunswick, Home Office; USA, MS,  Byhalia, Home Office; Remote, Hawaii, USA; Remote, Utah, USA; USA, LA,  Saint Francisville, Home Office; USA, IL, Home Office; USA, GA,  Rome, Home Office; Remote, Michigan, USA; USA, CT,  Windsor, Home Office; USA, SC,  Florence, Home Office; Remote, Northern Mariana Islands, USA; USA, TX,  Houston, Home Office; USA, UT,  Layton, Home Office; USA, WA,  Seattle, Home Office; USA, TN,  Calhoun, Home Office; Remote, West Virginia, USA; Remote, Idaho, USA; USA, MT,  Colstrip, Home Office; USA, MS,  Crystal Springs, Home Office; USA, WI, Green Lake, Home Office; USA, TN,  Kingsport, Home Office; USA, NC,  Kings Mountain, Home Office; USA, NC,  Hickory, Home Office; USA, OR,  The Dalles, Home Office; Remote,  California,  USA; USA, VA,  Bland, Home Office; Remote, Vermont, USA; USA, NJ,  Linden, Home Office; USA, OK,  Westville, Home Office; Remote, Tennessee, USA; Remote, Delaware, USA; Remote, Georgia, USA; USA, CT,  Bloomfield, Home Office; USA, KY,  Lexington, Home Office; Remote, North Dakota, USA; USA, MS,  Senatobia, Home Office; USA, SC,  Greenville, Home Office; USA, MA,  Medford, Home Office; Remote, Kansas, USA; USA, GA,  Valdosta, Home Office; USA, ME, Home Office; USA, AL,  Montgomery, Home Office; Remote, Arkansas, USA; USA, WA,  Kent, Home Office; Remote, Oklahoma, USA; USA, TN,  Brentwood, Home Office; USA, NC,  Shelby, Home Office; USA, MI,  Escanaba, Home Office; Remote, Washington, USA; Remote, New Hampshire, USA; USA, PA,  Erie, Home Office; USA, MO,  Earth City, Home Office; USA, CT,  Wilton, Home Office; USA, NC,  Canton, Home Office; Remote, Guam, USA; USA, MS,  Columbus, Home Office; USA, AR,  Jonesboro, Home Office; USA, TN,  Rogersville, Home Office; USA, SC,  Charleston, Home Office; Remote, Maryland, USA; Remote, Montana, USA; Remote, Oregon USA; USA, AL,  Muscle Shoals, Home Office; USA, AL,  Theodore, Home Office; USA, CA,  San Diego, Home Office; Remote, Mississippi, USA; USA, CA,  Irvine, Home Office; USA, GA,  Gainesville, Home Office; USA, AR,  Ashdown, Home Office; Remote, Florida, USA; USA, TN,  Alamo, Home Office; USA, GA,  Flowery Branch, Home Office; USA, CA,  Anaheim, Home Office; Remote, Pennsylvania, USA; USA, CA,  Carlsbad, Home Office; USA, OK,  Oklahoma City, Home Office; USA, CA,  San Francisco, Home Office; USA, WV,  Charleston, Home Office; USA, WI,  Port Edwards, Home Office; USA, OK,  Tulsa, Home Office; Remote, Virginia, USA; USA, VA,  Salem, Home Office; USA, LA,  Hahnville, Home Office; Remote, Missouri, USA; Remote, New York, USA; USA, MA,  Billerica, Home Office; USA, CO, Home Office; USA, ME,  Westbrook, Home Office; Remote, Alabama, USA; USA, AR,  Clarksville, Home Office; Remote, Nebraska, USA; USA, CA,  San Jose, Home Office; USA, VA,  South Boston, Home Office; USA, AR,  Crossett, Home Office; USA, WI,  Rothschild, Home Office; USA, AZ,  Tucson, Home Office; USA, CA,  Pomona, Home Office; USA, TN,  Selmer, Home Office; USA, NC,  Weaverville, Home Office; Remote, Alaska, USA; USA, CT,  Plainville, Home Office; Remote,  Connecticut,  USA; USA, UT,  Taylorsville, Home Office; USA, NJ,  South Brunswick, Home Office; USA, CT,  Norwalk, Home Office; Remote, Virgin Islands, USA; Remote, South Carolina, USA; USA, TX,  Texarkana, Home Office; USA, TX,  Irving, Home Office",
+   "country": "Italy",
+   "city": "NC",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "Remote",
+   "salary": null,
+   "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Technical-Design---Promotion-Specialist_JR00053530-1",
    "posted": "2026-12-15"
   },
   {
@@ -3160,6 +3212,19 @@
    "workplace": "Remote",
    "salary": "£34.6K – £40.7K",
    "url": "https://www.jobs.ac.uk/job/DTY723/graphic-designer-fixed-term-part-time",
+   "posted": "2026-12-14"
+  },
+  {
+   "title": "3D & Live Motion Designer",
+   "company": "Teamwass",
+   "location": "GBR - Wheatley Office, United Kingdom",
+   "country": "United Kingdom",
+   "city": "GBR",
+   "discipline": "Motion",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://teamwass.wd5.myworkdayjobs.com/wassermancareers/job/GBR---Wheatley-Office/XMLNAME-3D---Live-Motion-Designer_R6004",
    "posted": "2026-12-14"
   },
   {
@@ -3628,6 +3693,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://job-boards.greenhouse.io/bettyjobboard/jobs/5324395007",
+   "posted": "2026-12-11"
+  },
+  {
+   "title": "Group Creative Director, Marketing",
+   "company": "Wwecorp",
+   "location": "London, UK, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://wwecorp.wd5.myworkdayjobs.com/IMG/job/London-UK/Group-Creative-Director--Marketing_R0008992",
    "posted": "2026-12-11"
   },
   {
@@ -4112,19 +4190,6 @@
    "posted": "2026-12-09"
   },
   {
-   "title": "Visual Merchandising Specialist adidas (H/F/D) Saint-Maximin",
-   "company": "Adidas",
-   "location": "France",
-   "country": "France",
-   "city": null,
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.adidas-group.com/job/France-Visual-Merchandising-Specialist-adidas-%28HFD%29-Saint-Maximin/1416363833/",
-   "posted": "2026-12-09"
-  },
-  {
    "title": "Visual Merchandiser (Part Time 30h) - New Opening Brugnato 5Terre Outlet",
    "company": "Adidas",
    "location": "Brugnato, Italy",
@@ -4135,6 +4200,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.adidas-group.com/job/Brugnato-Visual-Merchandiser-%28Part-Time-30h%29-New-Opening-Brugnato-5Terre-Outlet-SP/1455940433/",
+   "posted": "2026-12-09"
+  },
+  {
+   "title": "Visual Merchandising Specialist adidas (H/F/D) Saint-Maximin",
+   "company": "Adidas",
+   "location": "France",
+   "country": "France",
+   "city": null,
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://jobs.adidas-group.com/job/France-Visual-Merchandising-Specialist-adidas-%28HFD%29-Saint-Maximin/1416363833/",
    "posted": "2026-12-09"
   },
   {
@@ -4307,6 +4385,19 @@
    "posted": "2026-12-08"
   },
   {
+   "title": "Product Design Lead",
+   "company": "Sky",
+   "location": "Osterley, United Kingdom; Leeds, Whitehall",
+   "country": "United Kingdom",
+   "city": "Osterley",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://sky.wd3.myworkdayjobs.com/TUX/job/Osterley/Product-Design-Lead_R0060891-1",
+   "posted": "2026-12-08"
+  },
+  {
    "title": "Associate Creative Director",
    "company": "Blackline",
    "location": "London, United Kingdom",
@@ -4382,6 +4473,19 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.lever.co/weloglobal/0801af95-a128-4500-be7b-17de3f2e7c3b",
+   "posted": "2026-12-08"
+  },
+  {
+   "title": "Email Designer",
+   "company": "Harrods",
+   "location": "Hammersmith, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Hammersmith",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://harrods.wd3.myworkdayjobs.com/Harrods_External1/job/Hammersmith/Email-Designer_VAC-55854-1",
    "posted": "2026-12-08"
   },
   {
@@ -4515,6 +4619,19 @@
    "posted": "2026-12-07"
   },
   {
+   "title": "Design Manager",
+   "company": "Cyrusone",
+   "location": "European Headquarters - London, United Kingdom",
+   "country": "United Kingdom",
+   "city": "European",
+   "discipline": "Leadership",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://cyrusone.wd1.myworkdayjobs.com/CyrusOneCareerPortal/job/European-Headquarters---London/Design-Manager_R0008510",
+   "posted": "2026-12-07"
+  },
+  {
    "title": "Product Designer H/F",
    "company": "NEXTON",
    "location": "Lille, Hauts-de-France, France",
@@ -4590,6 +4707,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://job-boards.greenhouse.io/blankstreet/jobs/8226726003",
+   "posted": "2026-12-07"
+  },
+  {
+   "title": "Machine Tool Custom Products Design Engineer",
+   "company": "Renishaw",
+   "location": "Wotton-under-Edge, UK, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Wotton-under-Edge",
+   "discipline": "Product & UX",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://renishaw.wd3.myworkdayjobs.com/Renishaw/job/Wotton-under-Edge-UK/Machine-Tool-Custom-Products-Design-Engineer_R10328",
    "posted": "2026-12-07"
   },
   {
@@ -4855,14 +4985,14 @@
   {
    "title": "Senior Product Designer, Messaging",
    "company": "Vinteden",
-   "location": "Vilnius, Lithuania; Kaunas, Lithuania",
+   "location": "Kaunas, Lithuania; Vilnius, Lithuania",
    "country": "Lithuania",
-   "city": "Vilnius",
+   "city": "Kaunas",
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "€5.5K – €7.5K",
-   "url": "https://careers.vinted.com/jobs/5057175101?gh_jid=5057175101",
+   "url": "https://careers.vinted.com/jobs/5059067101?gh_jid=5059067101",
    "posted": "2026-12-04"
   },
   {
@@ -5568,6 +5698,19 @@
    "posted": "2026-12-01"
   },
   {
+   "title": "Marketing Videographer",
+   "company": "Cloudimperiumgames",
+   "location": "Manchester, United Kingdom",
+   "country": "United Kingdom",
+   "city": "Manchester",
+   "discipline": "Motion",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers/job/Manchester/Marketing-Videographer_JR101639-1",
+   "posted": "2026-12-01"
+  },
+  {
    "title": "Senior Art Director (d/f/m)",
    "company": "Jungvonmatt",
    "location": "Stuttgart",
@@ -5578,6 +5721,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jungvonmatt.jobs.personio.de/job/2916343",
+   "posted": "2026-12-01"
+  },
+  {
+   "title": "Senior Interior Designer",
+   "company": "SOM",
+   "location": "London, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Other",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://som.wd5.myworkdayjobs.com/External/job/London/Senior-Interior-Designer_R-4139",
    "posted": "2026-12-01"
   },
   {
@@ -7026,14 +7182,14 @@
   {
    "title": "Game Designer / AI Game Prototyper",
    "company": "Tripledot Studios",
-   "location": "Warsaw; Barcelona",
+   "location": "Barcelona; Warsaw",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Other",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043844101",
+   "url": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5043843101",
    "posted": "2026-11-23"
   },
   {
@@ -7947,19 +8103,6 @@
    "posted": "2026-11-17"
   },
   {
-   "title": "Senior Specialist Visual Merchandising Retail (m/w/d) - Region Süd",
-   "company": "Tomtailorgroup",
-   "location": "Headquarter Hamburg, Germany",
-   "country": "Germany",
-   "city": "Headquarter Hamburg",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://tomtailorgroup.wd502.myworkdayjobs.com/TomTailor/job/Headquarter-Hamburg/Senior-Specialist-Visual-Merchandising-Retail--m-w-d----Region-Sd_JR102980",
-   "posted": "2026-11-17"
-  },
-  {
    "title": "Design Engineer Hydraulics",
    "company": "JOST Umeå",
    "location": "Umeå, Sweden",
@@ -8144,14 +8287,14 @@
   {
    "title": "Product Designer",
    "company": "GWI",
-   "location": "London, UK; Athens, GR",
+   "location": "Athens, GR; London, UK",
    "country": "Europe-wide",
    "city": null,
    "discipline": "Product & UX",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8936053002",
+   "url": "https://job-boards.greenhouse.io/globalwebindex/jobs/8940854002",
    "posted": "2026-11-13"
   },
   {
@@ -8519,6 +8662,19 @@
    "posted": "2026-11-10"
   },
   {
+   "title": "Industrial Design Internship",
+   "company": "Accenture Song",
+   "location": "Eindhoven, Netherlands",
+   "country": "Netherlands",
+   "city": "Eindhoven",
+   "discipline": "Other",
+   "type": "Internship",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Eindhoven/Internship---Industrial-Design-IX_R00343384",
+   "posted": "2026-11-10"
+  },
+  {
    "title": "Motion Director",
    "company": "Koto",
    "location": "Berlin, Germany",
@@ -8750,6 +8906,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://jobs.smartrecruiters.com/ApplusIDIADA1/744000160564009",
+   "posted": "2026-11-09"
+  },
+  {
+   "title": "Senior Copywriter, Marketing",
+   "company": "Wwecorp",
+   "location": "London, UK, United Kingdom",
+   "country": "United Kingdom",
+   "city": "London",
+   "discipline": "Content",
+   "type": "Full-time",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://wwecorp.wd5.myworkdayjobs.com/IMG/job/London-UK/Senior-Copywriter--Marketing_R0008865-2",
    "posted": "2026-11-09"
   },
   {
@@ -9036,6 +9205,19 @@
    "workplace": "On-site",
    "salary": null,
    "url": "https://www.vml.com/careers/job/8928264002?gh_jid=8928264002",
+   "posted": "2026-11-05"
+  },
+  {
+   "title": "Stage - Assistant(e) Designer Bijoux (H/F/X) - Mode- Mars 2027",
+   "company": "Chanel",
+   "location": "Paris, France",
+   "country": "France",
+   "city": "Paris",
+   "discipline": "Other",
+   "type": "Internship",
+   "workplace": "On-site",
+   "salary": null,
+   "url": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Paris/Stage---Assistant-e--Designer-Bijoux--H-F-X----Mode--Mars-2027_JOBREQ00118088-2",
    "posted": "2026-11-05"
   },
   {
@@ -9793,19 +9975,6 @@
    "posted": "2026-10-29"
   },
   {
-   "title": "Copywriter",
-   "company": "Tylko",
-   "location": "Warszawa, Poland",
-   "country": "Poland",
-   "city": "Warsaw",
-   "discipline": "Content",
-   "type": "Full-time",
-   "workplace": "Hybrid",
-   "salary": null,
-   "url": "https://tylko.recruitee.com/o/copywriter",
-   "posted": "2026-10-28"
-  },
-  {
    "title": "Senior Product Designer",
    "company": "Beam Up",
    "location": "London",
@@ -9860,14 +10029,14 @@
   {
    "title": "Senior User Researcher, User Research",
    "company": "Vinteden",
-   "location": "Vilnius, Lithuania; Kaunas, Lithuania",
+   "location": "Kaunas, Lithuania; Vilnius, Lithuania",
    "country": "Lithuania",
-   "city": "Vilnius",
+   "city": "Kaunas",
    "discipline": "Research",
    "type": "Full-time",
    "workplace": "On-site",
    "salary": "€3.3K – €5.8K",
-   "url": "https://careers.vinted.com/jobs/4996026101?gh_jid=4996026101",
+   "url": "https://careers.vinted.com/jobs/4996028101?gh_jid=4996028101",
    "posted": "2026-10-28"
   },
   {
@@ -9910,19 +10079,6 @@
    "posted": "2026-10-28"
   },
   {
-   "title": "Senior/Staff Product Designer (Virtual Clinics)",
-   "company": "Flo Health",
-   "location": "London",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": "£85K – £115K",
-   "url": "https://job-boards.greenhouse.io/flohealth/jobs/8044336003",
-   "posted": "2026-10-27"
-  },
-  {
    "title": "3D Creative Engineer – Rigging, Animation & Tools - Blenda",
    "company": "Epidemic Sound",
    "location": "Stockholm HQ",
@@ -9933,84 +10089,6 @@
    "workplace": "Remote",
    "salary": null,
    "url": "https://jobs.ashbyhq.com/epidemic-sound/ed988e07-e5e8-455a-9c43-a7d9c12be18f",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "Director, Product Design",
-   "company": "Sitecore",
-   "location": "Dublin",
-   "country": "Ireland",
-   "city": "Dublin",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/sitecore/180c51bb-d4c0-4562-a6d1-758d0672a492",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "Manager Structures Design, LV Structures (m/f/d)",
-   "company": "Isar Aerospace SE",
-   "location": "Parsdorf, Bavaria, Germany",
-   "country": "Germany",
-   "city": "Parsdorf",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4997386101",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "Propulsion Test Design Engineer (m/f/d)",
-   "company": "Isar Aerospace SE",
-   "location": "Kiruna, Norrbotten, Sweden",
-   "country": "Sweden",
-   "city": "Kiruna",
-   "discipline": "Product & UX",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5017349101",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "Graphic Designer - AI Focused",
-   "company": "Max Mara Fashion Group",
-   "location": "Reggio Emilia, Emilia-Romagna, Italy",
-   "country": "Italy",
-   "city": "Reggio Emilia",
-   "discipline": "Brand",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/MaxMaraFashionGroup/744000158012699",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "Product Design Lead",
-   "company": "Neko Health",
-   "location": "Stockholm",
-   "country": "Sweden",
-   "city": "Stockholm",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/neko-health/853621ea-bbf3-427e-adea-3f4f601cfef6",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "Project Manager Nieuwbouw bij Ship Motion Group",
-   "company": "Delistaff",
-   "location": "Dordrecht, Netherlands",
-   "country": "Netherlands",
-   "city": "Dordrecht",
-   "discipline": "Motion",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://delistaff.recruitee.com/o/project-manager-nieuwbouw-bij-ship-motion-group",
    "posted": "2026-10-27"
   },
   {
@@ -10025,45 +10103,6 @@
    "salary": null,
    "url": "https://jobs.ashbyhq.com/neuralconcept/89660adc-c92e-4d30-842c-400fe5a90b8d",
    "posted": "2026-10-27"
-  },
-  {
-   "title": "Art Director",
-   "company": "Uforce",
-   "location": "United Kingdom - London",
-   "country": "United Kingdom",
-   "city": "London",
-   "discipline": "Leadership",
-   "type": "Full-time",
-   "workplace": "Remote",
-   "salary": null,
-   "url": "https://jobs.ashbyhq.com/uforce/36bf9e2e-613d-46aa-975f-e708ee9eb053",
-   "posted": "2026-10-27"
-  },
-  {
-   "title": "2027 Graduate - Industrial Designer - Bray (Ireland)",
-   "company": "PA Consulting",
-   "location": "Bray, Ireland",
-   "country": "Ireland",
-   "city": "Bray",
-   "discipline": "Other",
-   "type": "Full-time",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157847011",
-   "posted": "2026-10-26"
-  },
-  {
-   "title": "2027 Industrial Placement - Industrial Designer - Bray (Ireland)",
-   "company": "PA Consulting",
-   "location": "Bray, Ireland",
-   "country": "Ireland",
-   "city": "Bray",
-   "discipline": "Other",
-   "type": "Internship",
-   "workplace": "On-site",
-   "salary": null,
-   "url": "https://jobs.smartrecruiters.com/PAConsulting/744000157848021",
-   "posted": "2026-10-26"
   }
  ]
 }
