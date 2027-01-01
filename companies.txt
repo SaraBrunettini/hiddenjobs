@@ -2279,3 +2279,35 @@ Zelh | zelh | recruitee
 
 # Found by discover.js on 2026-12-20
 Tapestry | tapestry.wd108/Tapestry_Careers | workday
+
+# Found by discover.js on 2027-01-01
+Audi Business Innovation Gmbh | audi-business-innovation-gmbh | personio
+Audif1 | audif1 | personio
+Axelera | axelera | ashby
+Causaprima | causaprima | ashby
+Givedirectly | givedirectly | greenhouse
+Nichecom | nichecom | greenhouse
+Raydar | raydar | workable
+Rollstack | rollstack | ashby
+Sibill | sibill | ashby
+Super Dispatch | superdispatch | breezy
+
+# Hiring designers in Europe on investors' job boards, 2027-01-01; board guessed on each run
+Phaidra
+Plex Systems, Inc.
+Spindle Ai (spindle.ai)
+
+# Hiring designers open to Europe on remote job sites, 2027-01-01; board guessed on each run
+Awe Inspired
+Consensys
+FYUL
+GPC
+IndieKidz GmbH
+QuickBase Inc.
+SkyCell AG
+Thiga
+Upfront
+Virtuos
+fastn, Inc.
+garden3d
+metaVentis GmbH
